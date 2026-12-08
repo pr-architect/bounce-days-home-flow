@@ -7641,6 +7641,109 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
 #scr .bdc-a .bx svg{width:24px;height:24px;margin-bottom:8px}
 #scr .bdc-a .bx.more{justify-content:flex-start}
 .bdf-box .bdf-link{display:inline-flex;align-items:center;gap:2px} .bdf-box .bdf-link svg{width:16px;height:16px;flex:none}
+
+/* v8 (8 Dec): benefit page structure (intro box, details box, How it works box) and the Hold EV sheet */
+.bdf-body--b{gap:12px}
+.bdf-intro{display:flex;align-items:center;gap:12px;padding:16px;border-radius:var(--radius-x-large,20px);background:linear-gradient(180deg,var(--bg-surface) 0%,var(--red-100) 100%);border:1px solid var(--border-subtle);box-shadow:var(--elevation-card)}
+.bdf-intro .bdf-ic{width:48px;height:48px;border-radius:14px}
+.bdf-intro .bdf-ic svg{width:28px;height:28px}
+.bdf-intro .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.bdf-intro .nm{display:flex;align-items:center;gap:8px}
+.bdf-intro h1{font:700 20px/28px var(--font-sans)}
+.bdf-intro p{font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+.bdf-bh{font:700 16px/20px var(--font-sans)}
+.bdf-rows{display:flex;flex-direction:column}
+.bdf-r{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+.bdf-r + .bdf-r{border-top:1px solid var(--border-subtle)}
+.bdf-r > span:last-child{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.bdf-r b{font-weight:500;color:var(--content-primary);font-variant-numeric:tabular-nums}
+.bdf-r small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+.bdf-how{list-style:none;display:flex;flex-direction:column;gap:12px}
+.bdf-how li{display:flex;gap:8px;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+.bdf-how li svg{flex:none;width:20px;height:20px;color:var(--green-500)}
+.bdf-how li b{font-weight:600;color:var(--content-primary)}
+.bdf-note2{display:flex;gap:8px;padding:12px;border-radius:12px;background:var(--blue-100);font:400 14px/20px var(--font-sans);color:var(--content-primary)}
+.bdf-note2 svg{flex:none;width:20px;height:20px;color:var(--blue-500)}
+.bdf-note2.warn{background:var(--amber-100)}
+.bdf-note2.warn svg{color:var(--amber-600)}
+.bdf-note2 b{font-weight:600}
+/* sheet: step box (EV locks, EV unlocks), booking note, fee row, fine print */
+.bdf-tl2{padding:16px;border:1px solid var(--border-subtle);border-radius:var(--radius-large);display:flex;flex-direction:column}
+.bdf-tl2 .st{position:relative;display:flex;align-items:flex-start;gap:12px;padding:0 0 20px 24px}
+.bdf-tl2 .st.last{padding-bottom:0}
+.bdf-tl2 .st::before{content:'';position:absolute;left:5px;top:16px;bottom:0;width:2px;background:var(--grey-300)}
+.bdf-tl2 .st.last::before{display:none}
+.bdf-tl2 .dot{position:absolute;left:0;top:4px;width:12px;height:12px;border-radius:50%;background:var(--bg-brand)}
+.bdf-tl2 .st.last .dot{background:var(--green-500)}
+.bdf-tl2 .l{flex:1;display:flex;flex-direction:column}
+.bdf-tl2 .l b{font:500 16px/20px var(--font-sans);color:var(--content-primary)}
+.bdf-tl2 .l small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+.bdf-tl2 .v{font:600 14px/20px var(--font-sans);text-align:right;font-variant-numeric:tabular-nums}
+.bdf-tl2 .tl-note{margin-top:16px;padding-top:12px;border-top:1px solid var(--border-subtle);font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+.bdf-tl2 .tl-note b{font-weight:600;color:var(--content-primary)}
+.bdf-fee{display:flex;justify-content:space-between;align-items:center;padding:4px 0;font:500 16px/20px var(--font-sans)}
+.bdf-fee b{font-weight:700}
+.bdf-fine{font:400 12px/16px var(--font-sans);color:var(--content-secondary);text-align:center}
+
+/* v9 (8 Dec): benefit name in the page header (with its tag); first box = "Not working for a day?" + ticked points */
+.bdf-top .bdf-tag{margin-left:-4px}
+.bdf-intro{align-items:flex-start}
+.bdf-intro .q{font:700 16px/20px var(--font-sans);color:var(--content-primary)}
+.bdf-intro ul{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.bdf-intro li{display:flex;gap:6px;font:400 14px/20px var(--font-sans);color:var(--content-primary)}
+.bdf-intro li svg{flex:none;width:16px;height:16px;margin-top:2px;color:var(--green-500)}
+
+/* v10 (8 Dec): plain white pitch box (no icon); detail rows with the explanation under the label */
+.bdf-pitch{padding:16px;border-radius:var(--radius-large);background:var(--bg-surface);border:1px solid var(--border-subtle)}
+.bdf-pitch .q{font:700 16px/20px var(--font-sans);color:var(--content-primary)}
+.bdf-pitch ul{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.bdf-pitch li{display:flex;align-items:flex-start;gap:8px;font:400 12px/18px var(--font-sans);color:var(--content-secondary)}
+.bdf-pitch li svg{flex:none;width:14px;height:14px;margin-top:2px;color:var(--green-500)}
+.bdf-r2{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:12px 0}
+.bdf-r2 + .bdf-r2{border-top:1px solid var(--border-subtle)}
+.bdf-r2 .l{display:flex;flex-direction:column;gap:2px;min-width:0}
+.bdf-r2 .l > span{font:500 14px/20px var(--font-sans);color:var(--content-primary)}
+.bdf-r2 .l small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+.bdf-r2 > b{flex:none;font:600 14px/20px var(--font-sans);color:var(--content-primary);text-align:right;font-variant-numeric:tabular-nums}
+.bdf-card .bdf-note2{margin-top:4px}
+
+/* v11 (8 Dec): Hold EV sheet at least half the screen, more space between boxes, clean step box */
+#bdf .bdf-wrap.big .hx-sheet{min-height:56%;display:flex;flex-direction:column}
+#bdf .bdf-wrap.big .hx-sheet-body{flex:1;gap:20px;padding:12px 16px 8px}
+#bdf .bdf-wrap.big .bdf-fine{margin-top:auto}
+#bdf .bdf-tl2{padding:20px 16px 16px}
+#bdf .bdf-tl2 .st{padding:0 0 28px 28px;gap:12px}
+#bdf .bdf-tl2 .st.last{padding-bottom:0}
+#bdf .bdf-tl2 .st::before{left:5px;top:22px;bottom:6px}
+#bdf .bdf-tl2 .dot{top:4px}
+#bdf .bdf-tl2 .l{gap:4px}
+#bdf .bdf-tl2 .tl-note{margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--border-subtle);font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+/* v12 (8 Dec): Hold EV success screen reuses the sheet's step box */
+#bdf .bdf-done-box{width:100%;margin-top:12px;display:flex;flex-direction:column;gap:16px;text-align:left}
+
+/* v13 (8 Dec): top box with a light gradient and even spacing; section header above the details box.
+   Spacing system for this prototype: 16 px inside boxes, 12 px header → content, 8 px between list items. */
+#bdf .bdf-pitch{padding:16px;border-radius:var(--radius-large);border:1px solid var(--border-subtle);background:linear-gradient(180deg,var(--bg-surface) 0%,var(--red-100) 100%)}
+#bdf .bdf-pitch .q{margin:0;font:700 16px/20px var(--font-sans)}
+#bdf .bdf-pitch ul{margin:12px 0 0;padding:0;gap:8px}
+#bdf .bdf-pitch li{gap:8px;align-items:flex-start;font:400 12px/16px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-pitch li svg{width:12px;height:12px;margin-top:2px}
+#bdf .bdf-dsec{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+#bdf .bdf-sh2{margin:0;padding:0 4px;font:700 16px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-card--rows{padding:4px 16px}
+#bdf .bdf-card--rows .bdf-note2{margin:4px 0 12px}
+/* v14 (8 Dec): details box title back inside the box */
+#bdf .bdf-card--rows{padding:16px 16px 4px;gap:4px}
+#bdf .bdf-bh2{margin:0 0 4px;font:700 16px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-dsec{margin-top:0}
+/* v15 (8 Dec): End Hold success as a bottom sheet */
+#bdf .bdf-wrap.done .hx-sheet-body{gap:20px;padding:16px 16px 8px}
+#bdf .bdf-sdone{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding-top:8px}
+#bdf .bdf-sdone .ok{width:64px;height:64px;border-radius:50%;background:var(--green-100);color:var(--green-500);display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+#bdf .bdf-sdone .ok svg{width:36px;height:36px}
+#bdf .bdf-sdone h2{margin:0;font:700 20px/28px var(--font-sans)}
+#bdf .bdf-sdone p{margin:0;font:400 16px/24px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-wrap.big .bdf-sdone{padding-top:24px}
 </style>
 <script id="bdf-js">
 /* Bounce Days flow (8 Dec 2026), built on home v4.51.
@@ -7697,7 +7800,9 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
 
   /* ---------- rider state ---------- */
   var S;
-  function reset(){ S={saved:{hold:1,pl:1,emi:1},expiry:new Date(PLAN_END),hold:null,pl:null,due:0,emi:null}; }
+  /* mode 'active' = plan running till 20 Oct, 10:30 PM. mode 'expired' = plan ended, EV locked; "now" is 21 Oct, 9:00 AM. */
+  var NOW_EXP=new Date(2026,9,21,9,0), NOW_ACT=new Date(2026,9,20,14,0), END_ACT=new Date(2026,9,20,18,0), END_EXP=new Date(2026,9,21,13,0); /* "now" in each scenario */
+  function reset(mode){ S={mode:mode||'active',saved:{hold:1,pl:1,emi:1},expiry:new Date(PLAN_END),hold:null,pl:null,due:0,emi:null}; }
   reset();
   function rupee(n){ return '₹'+n.toLocaleString('en-IN'); }
   function fmt(d){ var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getMonth()], h=d.getHours(), mm=('0'+d.getMinutes()).slice(-2), ap=h>=12?'PM':'AM'; h=h%12||12; return d.getDate()+' '+m+', '+h+':'+mm+' '+ap; }
@@ -7706,7 +7811,12 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   function inDays(d){ var n=d-DAY; return n===1?'in 1 day':'in '+n+' days'; }
 
   var USE={
-    hold:function(){ var a=new Date(S.expiry); S.hold={from:a,to:add(a,24)}; S.expiry=add(a,24); S.saved.hold--; },
+    /* Owner, 8 Dec (v2): Hold EV starts now, when the rider opts in (EV locks), and ends 24 h later (EV unlocks).
+       The booking extends to plan expiry + 24 h, also when the plan has already expired. */
+    hold:function(){
+      var now=S.mode==='expired'?NOW_EXP:NOW_ACT;
+      S.hold={from:new Date(now),to:add(now,24),state:'running'}; S.expiry=add(PLAN_END,24);
+      S.saved.hold--; },
     pl:function(){ var a=new Date(S.expiry); S.pl={from:a,to:add(a,24)}; S.expiry=add(a,24); S.due+=340; S.saved.pl--; },
     emi:function(){ var a=new Date(S.expiry); S.emi={start:a,paid:1}; S.expiry=add(a,24); S.saved.emi--; },
     dues:function(){ S.due=0; }
@@ -7742,7 +7852,7 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   function home(){ stack=[]; draw(false); }
 
   /* ---------- pieces ---------- */
-  function head(t){ return '<div class="bdf-top"><button type="button" class="bdf-back" data-a="back" aria-label="Back">'+I.back+'</button><h1 class="bdf-title">'+t+'</h1></div>'; }
+  function head(t,tag){ return '<div class="bdf-top"><button type="button" class="bdf-back" data-a="back" aria-label="Back">'+I.back+'</button><h1 class="bdf-title">'+t+'</h1>'+(tag||'')+'</div>'; }
   function ic(k,cls){ return '<span class="bdf-ic '+(cls||BEN[k].c)+'">'+I[k]+'</span>'; }
   function fact(list){ return '<ul class="bdf-facts">'+list.map(function(x){return '<li>'+I.tick+x+'</li>';}).join('')+'</ul>'; }
   function lines(list,tot){ return '<div class="bdf-lines">'+list.map(function(x,i){return '<div class="bdf-line'+(tot&&i===list.length-1?' tot':'')+'"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>';}).join('')+'</div>'; }
@@ -7831,18 +7941,10 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   }
 
   SCR.detail=function(p){
+    if(p.k==='hold') return holdPage();
     var k=p.k, b=BEN[k], st=status(k), body='', foot='';
     var e=S.expiry, e24=add(e,24);
-    if(k==='hold'){
-      if(S.hold){
-        body='<div class="bdf-card">'+lines([['EV locked from',fmt(S.hold.from)],['EV unlocks',fmt(S.hold.to)],['Paid','₹150']])+'</div>'+
-          fact(['Changed your mind? Cancel before '+fmt(S.hold.from)+' to get the ₹150 and the hold day back.','Want to ride during the hold? Recharge, then tap End hold on home.']);
-        foot='<button type="button" class="bdf-btn bdf-btn--s" data-a="cancel-hold">Cancel hold</button>';
-      } else {
-        body='<div class="bdf-card"><p class="bdf-tx"><span class="h" style="font-size:14px;line-height:16px">If you hold now</span></p>'+lines([['EV locked from',fmt(e)],['EV unlocks',fmt(e24)],['You pay','₹150']])+'</div>'+
-          fact(['Your EV stays with you, locked, for 24 hours after your plan ends.','Uses ₹150 and 1 saved hold day.','Need to ride sooner? Recharge any time and tap End hold.','Changed your mind? Cancel before your plan ends to get the ₹150 and hold day back.','Hold days don’t add Bounce Days.']);
-      }
-    } else if(k==='pl'){
+    if(k==='pl'){
       if(S.pl){
         body='<div class="bdf-card">'+lines([['1-day plan, 100 km',fmt(S.pl.from).split(',')[0]+' to '+fmt(S.pl.to).split(',')[0]],['Ends',fmt(S.pl.to)],['To pay',rupee(S.due)]],true)+'</div>'+
           fact(['Clear the dues before your next recharge.','Your EV keeps running in the meantime.']);
@@ -7875,7 +7977,6 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
       var n=S.saved[k]||0, lockDay=p.day&&p.day>DAY?p.day:null;
       if(lockDay&&!n) foot='<button type="button" class="bdf-btn" disabled>Unlocks on Day '+lockDay+'</button>';
       else if(!n) foot='<button type="button" class="bdf-btn" disabled>Used. Next on Day '+nextOf(k)+'</button>';
-      else if(k==='hold') foot='<button type="button" class="bdf-btn" data-a="hold">Hold EV for ₹150</button>';
       else if(k==='pl') foot='<button type="button" class="bdf-btn" data-a="pl">Use pay later</button>';
       else if(k==='emi') foot=S.due?'<button type="button" class="bdf-btn" data-a="pay-dues">Pay '+rupee(S.due)+' dues</button>':'<button type="button" class="bdf-btn" data-a="emi">Pay part 1, ₹500</button>';
     }
@@ -7887,8 +7988,13 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   };
 
   SCR.done=function(p){
+    if(p.k==='hold') return '<div class="bdf-done"><span class="ok">'+I.check+'</span><h1>Your EV is on Hold EV</h1>'+
+      '<p>Your EV will be locked soon. You can keep it with you, no need to return it.</p>'+
+      '<div class="bdf-done-box">'+holdSteps(true)+holdBooking()+'</div></div>'+
+      '<div class="bdf-foot"><button type="button" class="bdf-btn" data-a="to-home">Go to home</button></div>';
     var D={
-      hold:{h:'Your EV is on hold',p:'Your plan runs as usual till '+fmt(S.hold?S.hold.from:PLAN_END)+'. Then your EV stays with you, locked, for 24 hours.',l:S.hold?[['EV locked from',fmt(S.hold.from)],['EV unlocks',fmt(S.hold.to)],['Paid','₹150']]:[]},
+      hold:{h:'Your EV is on Hold EV',p:S.mode==='expired'?'Your EV is locked and stays with you till '+(S.hold?fmt(S.hold.to):'')+'. Recharge to unlock it, after ending Hold EV.':'Your EV is locked and stays with you. It unlocks on '+(S.hold?fmt(S.hold.to):'')+', or earlier if you tap End Hold.',
+        l:S.hold?[['Hold EV ends, EV unlocks',fmt(S.hold.to)],['Your booking extends to',fmt(add(PLAN_END,24))],['Hold fee paid','₹150']]:[]},
       pl:{h:'You can ride one more day',p:'Your EV keeps running when your plan ends. Pay the '+rupee(S.due)+' before your next recharge.',l:S.pl?[['Plan','1 day, 100 km'],['Now ends',fmt(S.pl.to)],['Your dues',rupee(S.due)]]:[]},
       emi:{h:'Your EMI week has started',p:'Part 1 is paid. Pay part 2 by '+fmt(S.expiry)+' to keep riding.',l:S.emi?[['Paid today','₹500'],['Part 2 due',fmt(S.expiry)],['Plan ends',fmt(add(S.emi.start,168))+' when all parts are paid']]:[]},
       dues:{h:'Dues cleared',p:'You have no dues now. You can recharge or start an EMI week.',l:[]}
@@ -7899,22 +8005,25 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
 
   /* ---------- sheets ---------- */
   var SHEET={
-    hold:function(){ var e=S.expiry; return {h:'Hold your EV for 24 hours?',p:'Your EV locks when your plan ends and stays with you till '+fmt(add(e,24))+'.',l:[['Hold fee','₹150'],['Hold days used','1 of '+S.saved.hold],['To pay','₹150']],pay:150}; },
+    hold:function(){ return {h:'Hold your EV for 24 hours',html:holdSheetBody(),pay:150,cta:'Pay ₹150 and Hold EV',plain:true,big:true}; },
+    'end-hold':function(){ return endHoldSheet(); },
+    'hold-ended':function(){ return holdEndedSheet(); },
     pl:function(){ var e=S.expiry; return {h:'Ride one more day?',p:'A 1-day plan with 100 km starts when your plan ends. Nothing to pay today.',l:[['Ends',fmt(add(e,24))],['Pay-later days used','1 of '+S.saved.pl],['Added to your dues','₹340']],pay:0,cta:'Confirm'}; },
     emi:function(){ return {h:'Start your EMI week?',p:'You pay ₹500 today. The rest is due one part a day.',l:[['7-day plan',rupee(1999)],['Part 1 today','₹500'],['To pay','₹500']],pay:500}; },
     'emi-next':function(){ return {h:'Pay part '+(S.emi.paid+1)+'?',p:'Adds '+(S.emi.paid===3?'4 days':'1 day')+' to your plan.',l:[['To pay','₹500']],pay:500}; },
     'pay-dues':function(){ return {h:'Clear your dues?',p:'Pay-later dues have to be cleared before your next recharge.',l:[['Pay-later day',rupee(S.due)],['To pay',rupee(S.due)]],pay:S.due}; },
-    'cancel-hold':function(){ return {h:'Cancel your hold?',p:'You get the ₹150 and the hold day back. Your EV locks as usual when your plan ends.',l:[],cta:'Cancel hold',no:'Keep hold'}; }
+    'recharge':function(){ return {h:'Recharge',p:'Opens the plans page (not in this prototype).',l:[],cta:'OK'}; }
   };
-  function closeSheet(silent){ var w=root&&root.querySelector('.bdf-wrap'); if(w) w.remove(); if(!silent) panelSync(); }
+  function closeSheet(silent){ var w=root&&root.querySelector('.bdf-wrap'); if(w) w.remove(); if(root&&!stack.length) root.classList.remove('on'); if(!silent) panelSync(); }
   function openSheet(a){
-    var s=SHEET[a](), host=root.lastElementChild; closeSheet(true);
+    ensureRoot(); var s=SHEET[a](); closeSheet(true); var host=stack.length?root.lastElementChild:root; if(!stack.length) root.classList.add('on');
     var pay=s.pay?'<div class="bdf-pay">'+'<span class="bdf-ic n">'+I.upi+'</span><span class="bdf-tx"><span class="h">Pay with UPI</span><span class="s">Bounce wallet first, then UPI</span></span></div>':'';
-    var w=document.createElement('div'); w.className='bdf-wrap';
+    var w=document.createElement('div'); w.className='bdf-wrap'+(s.big?' big':'')+(s.cls?' '+s.cls:'');
     w.innerHTML='<button class="hx-scrim" aria-label="Close" data-a="x"></button><div class="hx-sheet" role="dialog" aria-modal="true" aria-labelledby="bdf-sh">'+
       '<div style="padding:8px 0 0"><span class="hx-sheet-grab" aria-hidden="true"></span></div>'+
-      '<div class="hx-sheet-body"><h2 id="bdf-sh">'+s.h+'</h2><p class="sp">'+s.p+'</p>'+(s.l.length?lines(s.l,true):'')+pay+'</div>'+
+      '<div class="hx-sheet-body">'+(s.h?'<h2 id="bdf-sh">'+s.h+'</h2>':'')+(s.html||('<p class="sp">'+s.p+'</p>'+(s.l.length?lines(s.l,true):'')))+(s.plain?'':pay)+'</div>'+
       '<div class="bdf-foot"><button type="button" class="bdf-btn" data-a="ok">'+(s.cta||'Pay '+rupee(s.pay))+'</button>'+(s.no?'<button type="button" class="bdf-btn bdf-btn--s" data-a="x">'+s.no+'</button>':'')+'</div></div>';
+    if(!s.h) w.querySelector('.hx-sheet').setAttribute('aria-label',s.label||'');
     w.dataset.act=a; host.appendChild(w); w.querySelector('[data-a="ok"]').focus(); panelSync();
   }
   function confirm(a,btn){
@@ -7924,7 +8033,10 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
       else if(a==='emi'){ USE.emi(); replaceTop('done',{k:'emi'}); }
       else if(a==='emi-next'){ S.emi.paid++; S.expiry=add(S.expiry,S.emi.paid===4?96:24); if(S.emi.paid===4){ S.emi=null; toast('All 4 parts paid. Your 7-day plan is complete.'); } draw(false); }
       else if(a==='pay-dues'){ USE.dues(); if(S.pl) S.pl=null; replaceTop('done',{k:'dues'}); }
-      else if(a==='cancel-hold'){ S.expiry=add(S.expiry,-24); S.hold=null; S.saved.hold++; draw(false); toast('Hold cancelled. ₹150 refunded to your wallet.'); }
+      else if(a==='end-hold'){
+        if(S.mode!=='expired') S.expiry=add(PLAN_END,heldHours()); S.hold=null; clickHidden('.hd-panel .qa-seg button[data-v="off"]'); if(stack.length) draw(false); openSheet('hold-ended'); }
+      else if(a==='hold-ended'){ closeSheet(); home(); }
+      else if(a==='recharge'){ closeSheet(); }
     }
     var sv=SHEET[a]();
     if(sv.pay){ btn.classList.add('busy'); btn.textContent='Paying…'; setTimeout(go,700); } else go();
@@ -7939,6 +8051,7 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     if(!stack.length && e.target.closest && (e.target.closest('#scr .bdc')||e.target.closest('#ea-qa [data-k="days"]'))){
       e.stopPropagation(); e.preventDefault(); push('days'); return;
     }
+    if(!stack.length && S.hold && e.target.closest && e.target.closest('#scr .hd-strip .b-button')){ e.stopPropagation(); e.preventDefault(); openSheet('end-hold'); return; }
     if(!root||!root.contains(e.target)) return;
     var g=e.target.closest('[data-go]'), a=e.target.closest('[data-a]');
     if(a){
@@ -7949,7 +8062,7 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
       else if(v==='x') closeSheet();
       else if(v==='ok') confirm(a.closest('.bdf-wrap').dataset.act,a);
       else if(v==='to-days'){ stack=[{n:'days'}]; draw(false); }
-      else if(v==='to-home'){ home(); if(S.hold) toast('Hold booked for '+fmt(S.hold.from).split(',')[0]+'. It shows on home when your plan ends.'); }
+      else if(v==='to-home'){ home(); if(S.hold) clickHidden('.hd-panel .qa-seg button[data-v="running"]'); }
       else if(SHEET[v]) openSheet(v);
       return;
     }
@@ -7961,6 +8074,99 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     if(root.querySelector('.bdf-wrap')) closeSheet(); else if(root.querySelector('.bdf-pop')) closePop(); else back();
   });
   var rs=document.getElementById('m-restart'); if(rs) rs.addEventListener('click',function(){ reset(); home(); });
+
+  /* ---------- benefit page: one structure for every benefit ----------
+     1 intro box: icon, name (+ tag), one subtext line
+     2 details box: time and details (not active) or the rider's live hold (active)
+     3 How it works box */
+  function intro(k,q,pts){
+    return '<div class="bdf-intro">'+ic(k)+'<div class="tx"><p class="q">'+q+'</p><ul>'+pts.map(function(x){ return '<li>'+I.check+'<span>'+x+'</span></li>'; }).join('')+'</ul></div></div>';
+  }
+  function detailBox(title,rows,note){
+    return '<section class="bdf-dsec"><div class="bdf-card bdf-card--rows"><h2 class="bdf-bh2">'+title+'</h2><div class="bdf-rows">'+rows.map(function(r){
+      return '<div class="bdf-r2"><span class="l"><span>'+r[0]+'</span>'+(r[2]?'<small>'+r[2]+'</small>':'')+'</span><b>'+r[1]+'</b></div>'; }).join('')+'</div>'+(note||'')+'</div></section>';
+  }
+  function howBox(items){
+    return '<div class="bdf-card"><h2 class="bdf-bh">How it works</h2><ul class="bdf-how">'+items.map(function(x){ return '<li>'+I.tick+'<span><b>'+x[0]+'</b> '+x[1]+'</span></li>'; }).join('')+'</ul></div>';
+  }
+  function infoNote(txt,warn){ return '<div class="bdf-note2'+(warn?' warn':'')+'">'+I.info+'<span>'+txt+'</span></div>'; }
+
+  var HOLD_HOW=[
+    ['Hold EV.','Your EV is locked for 24 hours. The hold starts when your EV locks after you choose Hold EV.'],
+    ['No return.','Keep the EV with you. You don’t need to return it at a hub.'],
+    ['Unlock any time.','You can unlock your EV any time during the 24 hours. Tap End Hold to unlock it.'],
+    ['No cancellation.','Once you choose Hold EV and pay ₹150, the hold can’t be cancelled.'],
+    ['Bounce Days.','Your hold day counts towards your Bounce Days.'],
+    ['No limits.','You earned this benefit, so there are no usage limits. When a hold is over, you can choose Hold EV again if you have one available.']];
+  function holdKey(){
+    var x=S.mode==='expired';
+    if(!S.hold) return S.saved.hold>0?(x?'hold-exp':'hold'):'hold-none';
+    return x?'hold-exp-run':'hold-run';
+  }
+  function holdRows(paid){
+    var x=S.mode==='expired', now=x?NOW_EXP:NOW_ACT, h=S.hold, from=h?h.from:now, to=h?h.to:add(now,24);
+    return [[paid?'Hold EV started':'Hold EV starts',fmt(from),paid?'Your EV locked when you opted for Hold EV':'When you opt for Hold EV'],
+      ['Hold EV ends, EV unlocks',fmt(to),'You can unlock before this time by ending Hold EV'],
+      ['Your booking extends to',fmt(add(PLAN_END,24)),x?'Your plan already expired on '+fmt(PLAN_END):'Your plan extends by the time your EV is on Hold EV'],
+      [paid?'Hold fee paid':'Hold fee','₹150']];
+  }
+  function holdPage(){
+    var n=S.saved.hold, x=S.mode==='expired', h=S.hold, nx=nextOf('hold'), tag, box, foot='';
+    if(h){
+      tag='<span class="bdf-tag g">Active</span>';
+      box=detailBox('Your Active Hold EV Details',holdRows(true),x?infoNote('Your plan has expired. After Hold EV ends, your EV stays locked. Recharge to unlock it, after ending Hold EV.',true):'');
+      foot='<button type="button" class="bdf-btn" data-a="end-hold">End Hold</button>';
+    } else if(n>0){
+      tag='<span class="bdf-tag g">'+n+' available</span>';
+      box=detailBox('Demo: If you opt for Hold EV now',holdRows(false).concat([['Available',n+' Hold EV']]));
+      foot='<button type="button" class="bdf-btn" data-a="hold">Hold EV for ₹150</button>';
+    } else {
+      tag='<span class="bdf-tag n">0 available</span>';
+      box=detailBox('Your next Hold EV',[['Available','0 Hold EV'],['Next Hold EV','Day '+nx,inDays(nx)],['Hold fee','₹150']]);
+      foot='<button type="button" class="bdf-btn" disabled>Next Hold EV on Day '+nx+'</button>';
+    }
+    return head('Hold EV',tag)+'<div class="bdf-body bdf-body--b">'+
+      '<div class="bdf-pitch"><p class="q">Not working for a day?</p><ul>'+
+        ['Pay ₹150 instead of a full day’s charge.','No need to return the EV at our hub. Keep it with you, locked.'].map(function(t){ return '<li>'+I.check+'<span>'+t+'</span></li>'; }).join('')+
+      '</ul></div>'+box+howBox(HOLD_HOW)+'</div>'+(foot?'<div class="bdf-foot">'+foot+'</div>':'');
+  }
+  /* Hold EV sheet: what happens (starts, ends), booking, fee */
+  function holdSteps(noSub){
+    var x=S.mode==='expired', now=S.hold?S.hold.from:(x?NOW_EXP:NOW_ACT);
+    var steps=[['Hold EV starts, now',fmt(now),'Your EV locks'],['Hold EV ends, EV unlocks',fmt(add(now,24)),'24 hours later']];
+    return '<div class="bdf-tl2">'+steps.map(function(r,i){ return '<div class="st'+(i?' last':'')+'"><span class="dot"></span><span class="l"><b>'+r[0]+'</b>'+(noSub?'':'<small>'+r[2]+'</small>')+'</span><span class="v">'+r[1]+'</span></div>'; }).join('')+
+      '<p class="tl-note">You can unlock it before this by tapping End Hold.</p></div>';
+  }
+  function holdBooking(){
+    return S.mode==='expired'?infoNote('<b>Your plan expired on '+fmt(PLAN_END)+'.</b> After Hold EV ends, your EV stays locked. Recharge to unlock it, after ending Hold EV.',true)
+      :infoNote('<b>Your booking extends to '+fmt(add(PLAN_END,24))+'.</b> Your plan extends by the time your EV is on Hold EV.');
+  }
+  function holdSheetBody(){
+    return holdSteps()+holdBooking()+'<p class="bdf-fine">Once you pay, Hold EV can’t be cancelled.</p>';
+  }
+  /* End Hold: the booking extends by the hours the EV was actually on Hold EV (owner, 8 Dec). Scenario: ended 4 h in. */
+  function heldHours(){ return S.hold?Math.max(0,(END_ACT-S.hold.from)/H):0; }
+  function endHoldSheet(){
+    if(S.mode==='expired') return {h:'End Hold EV now?',html:
+      '<div class="bdf-tl2"><div class="st last"><span class="dot"></span><span class="l"><b>Hold EV ends</b></span><span class="v">'+fmt(END_EXP)+'</span></div></div>'+
+      infoNote('<b>Your plan expired on '+fmt(PLAN_END)+'.</b> Your EV stays locked after Hold EV ends. Recharge to unlock it, after ending Hold EV.',true),cta:'End Hold',no:'Keep Hold EV',plain:true};
+    return {h:'End Hold EV now?',html:
+      '<div class="bdf-tl2"><div class="st last"><span class="dot"></span><span class="l"><b>EV unlocks</b></span><span class="v">'+fmt(END_ACT)+'</span></div></div>'+
+      infoNote('<b>Your booking will be extended to '+fmt(add(PLAN_END,heldHours()))+'.</b>'),cta:'End Hold',no:'Keep Hold EV',plain:true};
+  }
+  function holdEndedSheet(){
+    if(S.mode==='expired') return {h:'',label:'Hold EV ended',cls:'done',plain:true,cta:'Go to home',html:
+      '<div class="bdf-sdone"><span class="ok">'+I.check+'</span><h2>Hold EV ended</h2><p>Your plan has expired, so your EV stays locked. Recharge to unlock it.</p></div>'};
+    return {h:'',label:'Hold EV ended',cls:'done',plain:true,cta:'Go to home',html:
+      '<div class="bdf-sdone"><span class="ok">'+I.check+'</span><h2>Hold EV ended</h2><p>Your EV will be unlocked in 5 min.</p></div>'+
+      infoNote('<b>Your booking is extended to '+fmt(S.expiry)+'.</b>')};
+  }
+  /* home: the existing hold strip and sheet say "End hold"; owner wants "End Hold" everywhere */
+  function patchEndHold(){
+    [].forEach.call(document.querySelectorAll('#scr .hd-strip .b-button, #scr .hd-sheet .hd-btn'),function(b){ if(/^End hold$/.test(b.textContent)) b.textContent='End Hold'; });
+    var t=document.querySelector('#scr .hd-strip .hd-t'); if(t&&S.hold){ var want='On Hold EV till '+fmt(S.hold.to); if(t.textContent!==want) t.textContent=want; }
+  }
+  var eq=0; new MutationObserver(function(){ if(eq) return; eq=requestAnimationFrame(function(){ eq=0; patchEndHold(); }); }).observe(document.documentElement,{childList:true,subtree:true});
 
   /* ---------- home Bounce Days card (variant A): no "in X days" under each box; last box = + icon and "Many more" ---------- */
   var PLUS='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>';
@@ -7981,10 +8187,20 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
       ['days','Bounce Days',function(){ reset(); stack=[{n:'days'}]; draw(true); }],
       ['pop','Milestone, Day 216',function(){ reset(); stack=[{n:'days'}]; draw(false); openPop(LADDER.findIndex(function(m){return m[0]===216;})); }]]],
     ['Hold EV',[
-      ['hold','Hold EV details',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }],
-      ['hold-pay','Pay ₹150',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(false); openSheet('hold'); }],
-      ['hold-done','Hold booked',function(){ reset(); USE.hold(); stack=[{n:'days'},{n:'done',p:{k:'hold'}}]; draw(true); }],
-      ['hold-home','Home, once the hold starts',function(){ reset(); USE.hold(); home(); clickHidden('.hd-panel .qa-seg button[data-v="running"]'); }]]],
+      ['hold','Plan active: details',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }],
+      ['hold-pay','Plan active: Hold EV sheet',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(false); openSheet('hold'); }],
+      ['hold-done','Plan active: paid',function(){ reset(); USE.hold(); stack=[{n:'days'},{n:'done',p:{k:'hold'}}]; draw(true); }],
+      ['hold-run','Plan active: EV on hold',function(){ reset(); USE.hold(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }],
+      ['hold-end','Plan active: End Hold sheet',function(){ reset(); USE.hold(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(false); openSheet('end-hold'); }],
+      ['hold-ended','Plan active: Hold EV ended',function(){ reset(); USE.hold(); S.expiry=add(PLAN_END,heldHours()); S.hold=null; home(); openSheet('hold-ended'); }],
+      ['hold-home','Home: EV on hold',function(){ reset(); USE.hold(); home(); clickHidden('.hd-panel .qa-seg button[data-v="running"]'); }],
+      ['hold-exp','Plan ended: details',function(){ reset('expired'); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }],
+      ['hold-exp-pay','Plan ended: Hold EV sheet',function(){ reset('expired'); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(false); openSheet('hold'); }],
+      ['hold-exp-done','Plan ended: paid',function(){ reset('expired'); USE.hold(); stack=[{n:'days'},{n:'done',p:{k:'hold'}}]; draw(true); }],
+      ['hold-exp-run','Plan ended: EV on hold',function(){ reset('expired'); USE.hold(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }],
+      ['hold-exp-end','Plan ended: End Hold sheet',function(){ reset('expired'); USE.hold(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(false); openSheet('end-hold'); }],
+      ['hold-exp-ended','Plan ended: Hold EV ended',function(){ reset('expired'); USE.hold(); S.hold=null; home(); openSheet('hold-ended'); }],
+      ['hold-none','No Hold EV left',function(){ reset(); S.saved.hold=0; stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }]]],
     ['Pay later',[
       ['pl','Pay later details',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'pl'}}]; draw(true); }],
       ['pl-ok','Confirm',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'pl'}}]; draw(false); openSheet('pl'); }],
@@ -8002,11 +8218,13 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   function panelSync(){
     if(!P) return;
     var t=top(), w=root&&root.querySelector('.bdf-wrap');
-    if(!t) cur=(document.querySelector('#scr .hd-strip')?'hold-home':'home');
+    if(!t&&w) cur=w.dataset.act==='hold-ended'?(S.mode==='expired'?'hold-exp-ended':'hold-ended'):(S.mode==='expired'?'hold-exp-end':'hold-end');
+    else if(!t) cur=(document.querySelector('#scr .hd-strip')?'hold-home':'home');
     else if(root.querySelector('.bdf-pop')) cur='pop';
-    else if(w) cur={hold:'hold-pay',pl:'pl-ok',emi:'emi-pay'}[w.dataset.act]||cur;
+    else if(w) cur={hold:S.mode==='expired'?'hold-exp-pay':'hold-pay','end-hold':S.mode==='expired'?'hold-exp-end':'hold-end','hold-ended':S.mode==='expired'?'hold-exp-ended':'hold-ended',pl:'pl-ok',emi:'emi-pay'}[w.dataset.act]||cur;
     else if(t.n==='days'||t.n==='all') cur=t.n;
-    else if(t.n==='done') cur=t.p.k+'-done';
+    else if(t.n==='done') cur=(t.p.k==='hold'&&S.mode==='expired')?'hold-exp-done':t.p.k+'-done';
+    else if(t.n==='detail'&&t.p.k==='hold') cur=holdKey();
     else if(t.n==='detail') cur=t.p.k==='emi'&&S.due&&!S.emi?'emi-due':(t.p.k==='helmet'||t.p.k==='unlock'||t.p.k==='hold'||t.p.k==='pl'||t.p.k==='emi'?t.p.k:'');
     [].forEach.call(P.querySelectorAll('button.st'),function(b){ b.classList.toggle('on',b.dataset.s===cur); });
   }
