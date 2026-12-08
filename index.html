@@ -7744,13 +7744,191 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
 #bdf .bdf-sdone h2{margin:0;font:700 20px/28px var(--font-sans)}
 #bdf .bdf-sdone p{margin:0;font:400 16px/24px var(--font-sans);color:var(--content-secondary)}
 #bdf .bdf-wrap.big .bdf-sdone{padding-top:24px}
+
+/* v16 (8 Dec): Pay later, EMI week, 2 hrs EV unlock, Free day — step dot colours, parts box */
+#bdf .bdf-tl2 .dot.d-r{background:var(--bg-brand)}
+#bdf .bdf-tl2 .dot.d-g{background:var(--green-500)}
+#bdf .bdf-tl2 .dot.d-n{background:var(--grey-300)}
+#bdf .bdf-card--parts{padding-bottom:16px}
+#bdf .bdf-card--parts .bdf-tl2{border:0;padding:8px 0 0}
+#bdf .bdf-wrap .bdf-tl2 + .bdf-note2,#bdf .bdf-done-box .bdf-note2{margin:0}
+
+/* ---- v17: Submit EV ---- */
+#bdf .bdf-qh{display:flex;flex-direction:column;gap:4px;padding:4px 0}
+#bdf .bdf-qh h2{margin:0;font:700 20px/28px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-qh p{margin:0;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-rs{padding:4px 16px;gap:0}
+#bdf .bdf-rs .opt{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;cursor:pointer;width:100%;font:500 16px/24px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-rs .opt + .opt{border-top:1px solid var(--border-subtle)}
+#bdf .bdf-rs .rad{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--grey-500);box-sizing:border-box}
+#bdf .bdf-rs .opt.on .rad{border:6px solid var(--red-500)}
+#bdf .bdf-rs .opt:focus-visible{outline:2px solid var(--red-500);outline-offset:2px;border-radius:8px}
+#bdf .bdf-ta{gap:8px}
+#bdf .bdf-ta label{font:600 14px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-ta textarea{box-sizing:border-box;width:100%;min-height:88px;padding:12px;border:1px solid var(--border-subtle);border-radius:12px;font:400 14px/20px var(--font-sans);color:var(--content-primary);resize:none;background:var(--bg-surface)}
+#bdf .bdf-ta textarea:focus{outline:none;border-color:var(--grey-500)}
+#bdf .bdf-ta small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-note2.ok{background:var(--green-100)}
+#bdf .bdf-note2.ok svg{color:var(--green-500)}
+#bdf .bdf-chk{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+#bdf .bdf-chk li{display:flex;gap:8px;align-items:flex-start}
+#bdf .bdf-chk li > svg{flex:none;width:16px;height:16px;margin-top:2px;color:var(--green-500)}
+#bdf .bdf-chk li span{display:flex;flex-direction:column;gap:2px}
+#bdf .bdf-chk b{font:600 14px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-chk small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-res .big{margin:8px 0 0;font:700 24px/32px var(--font-sans);color:var(--content-brand)}
+#bdf .bdf-res .s{margin:4px 0 0;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-raised{align-items:center;text-align:center;gap:8px;padding:24px 16px 16px}
+#bdf .bdf-raised .ok{width:56px;height:56px;border-radius:50%;background:var(--green-100);color:var(--green-500);display:flex;align-items:center;justify-content:center}
+#bdf .bdf-raised .ok svg{width:32px;height:32px}
+#bdf .bdf-raised h2{margin:4px 0 0;font:700 20px/28px var(--font-sans)}
+#bdf .bdf-raised > p{margin:0;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-raised .hub{width:100%;box-sizing:border-box;margin-top:12px;display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;background:var(--bg-subtle);text-align:left}
+#bdf .bdf-raised .hub .l{flex:1;display:flex;flex-direction:column;gap:2px}
+#bdf .bdf-raised .hub small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-raised .hub b{font:600 14px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-raised .dir{all:unset;cursor:pointer;width:36px;height:36px;display:flex;align-items:center;justify-content:center;color:var(--red-500)}
+#bdf .bdf-raised .dir svg{width:32px;height:32px}
+#bdf .bdf-raised .any{all:unset;cursor:pointer;margin-top:4px;font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-raised .any span{color:var(--content-brand);font-weight:600}
+#bdf .bdf-card--list{gap:0;padding:16px 16px 4px}
+#bdf .bdf-card--list .bdf-bh{margin-bottom:4px}
+#bdf .bdf-lrow{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;align-items:center;gap:12px;padding:12px 0}
+#bdf .bdf-lrow + .bdf-lrow{border-top:1px solid var(--border-subtle)}
+#bdf .bdf-lrow span{flex:1;display:flex;flex-direction:column;gap:2px}
+#bdf .bdf-lrow b{font:500 14px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-lrow small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-lrow > svg{flex:none;width:20px;height:20px;color:var(--content-secondary)}
+#bdf .bdf-offer{gap:16px}
+#bdf .bdf-offer .top{display:flex;align-items:center;gap:12px;margin:0}
+#bdf .bdf-offer .tx{flex:1;display:flex;flex-direction:column;gap:2px}
+#bdf .bdf-offer .tx b{font:700 16px/20px var(--font-sans)}
+#bdf .bdf-offer .tx small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-sp2{margin:-8px 0 0;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-dp{background:var(--green-100);border-color:transparent;gap:4px}
+#bdf .bdf-dp .b{font:700 14px/20px var(--font-sans);color:var(--green-600)}
+#bdf .bdf-dp p{margin:0;font:400 14px/20px var(--font-sans);color:var(--content-primary)}
+
+/* ---- v18: Return EV v2 ---- */
+#bdf .bdf-prog{display:flex;gap:6px;padding:0 16px 8px;flex:none}
+#bdf .bdf-prog i{flex:1;height:4px;border-radius:2px;background:var(--grey-200)}
+#bdf .bdf-prog i.on{background:var(--red-500)}
+#bdf .bdf-keep{position:relative;gap:12px}
+#bdf .bdf-keep.hl{border:2px solid var(--red-500);padding:15px;margin-top:10px}
+#bdf .bdf-sug{position:absolute;top:-11px;left:14px;height:22px;padding:0 8px;border-radius:var(--radius-full);background:var(--red-500);color:#fff;font:600 12px/22px var(--font-sans)}
+#bdf .bdf-keep .kh{display:flex;flex-direction:column;gap:4px}
+#bdf .bdf-keep .kh h2{margin:0;font:700 18px/24px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-keep .kh p{margin:0;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-keep .bl{display:flex;flex-direction:column}
+#bdf .bdf-brow{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;align-items:center;gap:12px;padding:12px 0}
+#bdf .bdf-brow + .bdf-brow{border-top:1px solid var(--border-subtle)}
+#bdf .bdf-brow .tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+#bdf .bdf-brow .tx b{font:600 14px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-brow .tx small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-brow > svg{flex:none;width:18px;height:18px;color:var(--content-secondary)}
+#bdf .bdf-keep .bdf-btn{width:100%}
+#bdf .bdf-dp{border-radius:12px;padding:12px;display:flex;flex-direction:column}
+#bdf .bdf-fixrow{display:flex;gap:12px;align-items:center}
+#bdf .bdf-fixrow > span:last-child{display:flex;flex-direction:column;gap:2px}
+#bdf .bdf-fixrow b{font:600 14px/20px var(--font-sans)}
+#bdf .bdf-fixrow small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-res .earn{margin:0 0 8px;font:500 12px/16px var(--font-sans);color:var(--green-600)}
+#bdf .bdf-raised .cancl{all:unset;cursor:pointer;margin-top:8px;font:600 14px/20px var(--font-sans);color:var(--content-brand)}
+#bdf .bdf-lock{gap:12px}
+#bdf .bdf-lock .lt{display:flex;gap:12px;align-items:flex-start}
+#bdf .bdf-lock .li{flex:none;width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--green-100);color:var(--green-600)}
+#bdf .bdf-lock.locked .li{background:var(--red-100);color:var(--content-brand)}
+#bdf .bdf-lock .li svg{width:22px;height:22px}
+#bdf .bdf-lock .lt > span:last-child{display:flex;flex-direction:column;gap:2px}
+#bdf .bdf-lock small{font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-lock b{font:700 16px/22px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-lock em{font:400 14px/20px var(--font-sans);font-style:normal;color:var(--content-secondary)}
+#bdf .bdf-lock .bdf-btn{width:100%}
+#bdf .bdf-lock .pen{padding:12px;border-radius:12px;background:var(--amber-100);font:400 14px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-lock .pen b{font:600 14px/20px var(--font-sans)}
+#bdf .bdf-lock .lk{margin:0;font:400 12px/16px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-lrow > .bdf-ic{width:36px;height:36px}
+#bdf .bdf-lrow > .bdf-ic svg{width:20px;height:20px}
+#bdf .bdf-lrow > .bdf-ic{flex:none;flex-direction:row}
+
+/* ---- v19: Return EV v3 (texts and icons from bounce-days-return-v3) ---- */
+#bdf .bdf-more{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 0 4px;border-top:1px solid var(--border-subtle);font:600 14px/20px var(--font-sans);color:var(--content-brand)}
+#bdf .bdf-more svg{width:18px;height:18px;transform:rotate(90deg);transition:transform .2s}
+#bdf .bdf-more.open svg{transform:rotate(-90deg)}
+#bdf .bdf-dp{gap:2px}
+#bdf .bdf-ways{padding:4px 16px;gap:0}
+#bdf .bdf-ways .w{display:flex;gap:12px;align-items:flex-start;padding:14px 0}
+#bdf .bdf-ways .w + .w{border-top:1px solid var(--border-subtle)}
+#bdf .bdf-ways .e{flex:none;font-size:22px;line-height:28px}
+#bdf .bdf-ways .w > span:last-child{display:flex;flex-direction:column;gap:4px}
+#bdf .bdf-ways b{font:600 16px/22px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-ways small{font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-pb{border-radius:var(--radius-large);padding:20px 18px;background:linear-gradient(150deg,#EAF6EE,#D3EDDC);border:1px solid #BFDFCA}
+#bdf .bdf-pb .earn{margin:0 0 8px;font:500 12px/16px var(--font-sans);color:#2F5C40}
+#bdf .bdf-pb .big{margin:0;font:700 22px/33px var(--font-sans);color:#14432A}
+#bdf .bdf-pb .big span{color:var(--green-600)}
+#bdf .bdf-pb .s{margin:10px 0 0;font:400 14px/21px var(--font-sans);color:#2F5C40}
+#bdf .bdf-trust{padding:4px 16px;gap:0}
+#bdf .bdf-trust .r{display:flex;gap:12px;align-items:center;padding:12px 0}
+#bdf .bdf-trust .r + .r{border-top:1px solid var(--border-subtle)}
+#bdf .bdf-trust .e{flex:none;font-size:20px;line-height:24px}
+#bdf .bdf-trust .tt{display:flex;flex-direction:column;gap:3px;font:500 15px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-trust .tt small{font:400 13px/18px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-raised .hub{margin-top:16px;padding:16px 0 0;background:none;border-radius:0;border-top:1px solid var(--border-subtle)}
+#bdf .bdf-raised .hub b{font:600 16px/22px var(--font-sans)}
+#bdf .bdf-raised .hub b span{font-weight:400;font-size:14px;color:var(--content-secondary)}
+#bdf .bdf-raised .hub small{font-size:13px}
+#bdf .bdf-raised .dir{width:44px;height:44px;border-radius:50%;background:var(--red-100)}
+#bdf .bdf-raised .dir svg{width:26px;height:26px}
+#bdf .bdf-raised .any{display:block;width:100%;text-align:left;margin-top:12px;font:400 14px/20px var(--font-sans)}
+#bdf .bdf-raised .any span{font-weight:500}
+#bdf .bdf-raised .cancl{display:block;width:100%;box-sizing:border-box;margin-top:14px;padding-top:14px;border-top:1px solid var(--border-subtle);text-align:center;font:500 15px/20px var(--font-sans);text-decoration:underline}
+#bdf .bdf-okband{background:var(--green-100);color:#14562f;border-radius:16px;padding:12px 14px;font:400 14px/20px var(--font-sans)}
+#bdf .bdf-lockc{border-radius:20px;padding:16px;border:1.5px solid}
+#bdf .bdf-lockc.ok{background:#FFF6E0;border-color:#F2DFB0;color:#5A3A00}
+#bdf .bdf-lockc.soon{background:#FFE9D6;border-color:#F5B98A;color:#7A3300}
+#bdf .bdf-lockc.locked{background:#FDECEC;border-color:#F0A8AA;color:#8E1F23}
+#bdf .bdf-lockc .lt{display:flex;gap:14px;align-items:flex-start}
+#bdf .bdf-lockc.locked .lt{align-items:center}
+#bdf .bdf-lockc .li{flex:none;width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;background:#fff}
+#bdf .bdf-lockc small{display:block;font:400 13.5px/18px var(--font-sans)}
+#bdf .bdf-lockc b{display:block;margin-top:2px;font:700 20px/25px var(--font-sans)}
+#bdf .bdf-lockc.locked b{font-size:22px}
+#bdf .bdf-lockc p{margin:6px 0 0;font:400 14px/20px var(--font-sans)}
+#bdf .bdf-lockc .bdf-btn{width:100%;margin-top:14px}
+#bdf .bdf-lockc .pen{margin-top:14px;background:#fff;border-left:4px solid var(--red-500);border-radius:12px;padding:12px 14px}
+#bdf .bdf-lockc .pen strong{display:block;font:700 16px/22px var(--font-sans);color:var(--red-500)}
+#bdf .bdf-lockc .pen span{display:block;margin-top:4px;font:400 14px/20px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-unl{gap:4px}
+#bdf .bdf-unl b{font:600 16px/22px var(--font-sans)}
+#bdf .bdf-unl p{margin:0;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-unl .bdf-btn{width:100%;margin-top:10px}
+#bdf .bdf-sec2{margin:8px 0 -4px;font:700 16px/22px var(--font-sans);color:var(--content-primary)}
+#bdf .bdf-card--list{padding:4px 16px}
+#bdf .bdf-ic.e{font-size:18px}
+
+/* ---- v20: launch-day marker on the Benefit Days track (existing riders) ---- */
+#bdf .bdf-sorry{margin:0;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-keep.hl{margin-top:0}
+/* launch-day start node: an arrow on the line, a gap, then the line towards the milestones */
+#bdf .bdf-trk .nd0.launch{border:0;background:none;padding:0;cursor:pointer;width:72px;margin-left:-4px}
+#bdf .bdf-trk .nd0.launch i{background:none;color:var(--green-500);width:24px;height:24px}
+#bdf .bdf-trk .nd0.launch i svg{width:20px;height:20px}
+#bdf .bdf-trk .nd0.launch .lb{white-space:nowrap;color:var(--content-primary)}
+#bdf .bdf-pop-p{margin:0;padding:0 16px 16px;font:400 14px/20px var(--font-sans);color:var(--content-secondary)}
+#bdf .bdf-trk.has-launch{padding-top:16px;margin-top:-8px}
+#bdf .bdf-trk.has-launch .in{margin-left:16px}
+/* launch-day block arrow: shaft + head, the line starts at its tip (owner sketch, 8 Dec) */
+#bdf .bdf-trk .nd0.launch i{width:44px;height:24px;border-radius:0}
+#bdf .bdf-trk .nd0.launch i svg{width:44px;height:24px}
+#bdf .bdf-trk .nd0.launch .lb{color:var(--content-secondary)}
 </style>
 <script id="bdf-js">
 /* Bounce Days flow (8 Dec 2026), built on home v4.51.
    Rider: Bounce Day 214, plan active till 20 Oct, 10:30 PM. Active on launch day (7 Dec), so the Thank You tier for
    Days 22–365 applies: 1 Pay later, 1 Hold EV, 1 EMI week (doc §4). 2 hrs EV unlock is on from Day 2.
    Rules from the doc tab "Benefits - Policy & Engg details". Example prices from that tab: hold ₹150,
-   1-day plan ₹340, EMI ₹500 a part. */
+   1-day plan ₹340, EMI week priced at the last 7-day plan, else ₹2,199. */
 (function(){
   var DAY=214;
   var PLAN_END=new Date(2026,9,20,22,30);
@@ -7802,7 +7980,7 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   var S;
   /* mode 'active' = plan running till 20 Oct, 10:30 PM. mode 'expired' = plan ended, EV locked; "now" is 21 Oct, 9:00 AM. */
   var NOW_EXP=new Date(2026,9,21,9,0), NOW_ACT=new Date(2026,9,20,14,0), END_ACT=new Date(2026,9,20,18,0), END_EXP=new Date(2026,9,21,13,0); /* "now" in each scenario */
-  function reset(mode){ S={mode:mode||'active',saved:{hold:1,pl:1,emi:1},expiry:new Date(PLAN_END),hold:null,pl:null,due:0,emi:null}; }
+  function reset(mode){ S={mode:mode||'active',saved:{hold:1,pl:1,emi:1,free:0},earned:{hold:1,pl:1,emi:1},expiry:new Date(PLAN_END),hold:null,pl:null,due:0,emi:null,unlock:null,free:null}; }
   reset();
   function rupee(n){ return '₹'+n.toLocaleString('en-IN'); }
   function fmt(d){ var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getMonth()], h=d.getHours(), mm=('0'+d.getMinutes()).slice(-2), ap=h>=12?'PM':'AM'; h=h%12||12; return d.getDate()+' '+m+', '+h+':'+mm+' '+ap; }
@@ -7814,7 +7992,7 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     /* Owner, 8 Dec (v2): Hold EV starts now, when the rider opts in (EV locks), and ends 24 h later (EV unlocks).
        The booking extends to plan expiry + 24 h, also when the plan has already expired. */
     hold:function(){
-      var now=S.mode==='expired'?NOW_EXP:NOW_ACT;
+      var now=S.mode==='expired'?PLAN_END:NOW_ACT; /* owner, 8 Dec: if the plan already ended, every benefit counts from plan expiry */
       S.hold={from:new Date(now),to:add(now,24),state:'running'}; S.expiry=add(PLAN_END,24);
       S.saved.hold--; },
     pl:function(){ var a=new Date(S.expiry); S.pl={from:a,to:add(a,24)}; S.expiry=add(a,24); S.due+=340; S.saved.pl--; },
@@ -7876,28 +8054,30 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   var EARNED={hold:1,pl:1,emi:1}; /* Thank You tier 22–365 */
   var NODE_W=64, YRS={365:'1 year',730:'2 years',1095:'3 years'};
   /* Track: Day 0 to Day 1,095 (3 years), then "More coming soon". */
-  function trackMs(){ return LADDER; }
+  /* existing riders (S.launch set): the track starts at launch day; nothing before it is drawn */
+  function trackMs(){ return S.launch?LADDER.filter(function(m){ return m[0]>S.launch; }):LADDER; }
   function track(){
-    var M=trackMs(), first=NODE_W/2, w=(M.length+1)*NODE_W, tail=NODE_W*1.6, ni=0; while(M[ni][0]<=DAY) ni++;
+    var M=trackMs(), first=NODE_W/2, w=(M.length+1)*NODE_W, tail=NODE_W*1.6, ni=0, base=S.launch||0; while(M[ni][0]<=DAY) ni++;
     /* node 0 is the start (Day 0); milestone i sits at slot i+1 */
     var x=function(slot){ return slot*NODE_W+first; };
-    var you=x(ni)+NODE_W*(DAY-M[ni-1][0])/(M[ni][0]-M[ni-1][0]);
+    var prev=ni?M[ni-1][0]:base, you=x(ni)+NODE_W*(DAY-prev)/(M[ni][0]-prev), gap=S.launch?22:0;
     var CH='<svg viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-    return '<div class="bdf-trk"><div class="in" style="width:'+(w+tail)+'px">'+
-      '<div class="line" style="left:'+first+'px;width:'+(w-NODE_W)+'px"><div class="fill" style="width:'+(you-first)+'px"></div></div>'+
+    return '<div class="bdf-trk'+(S.launch?' has-launch':'')+'"><div class="in" style="width:'+(w+tail)+'px">'+
+      '<div class="line" style="left:'+(first+gap)+'px;width:'+(w-NODE_W-gap)+'px"><div class="fill" style="width:'+(you-first-gap)+'px"></div></div>'+
       '<div class="line soon" style="left:'+(w-first)+'px;width:'+tail+'px"></div>'+
       '<div class="you" style="left:'+you+'px"><span>You</span></div>'+
-      '<div class="nd0" style="left:0"><i>'+I.check+'</i><span class="lb">0</span><span class="yr">Start</span></div>'+
+      (S.launch?'<button type="button" class="nd0 launch" style="left:0" data-a="launch-pop" aria-label="Launch day"><i><svg viewBox="0 0 44 24" aria-hidden="true"><rect x="1" y="7" width="21" height="10" rx="2" fill="currentColor"/><path d="M20 1.5 43.5 12 20 22.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></i><span class="lb">Launch day'+CH+'</span></button>'
+        :'<div class="nd0" style="left:0"><i>'+I.check+'</i><span class="lb">0</span><span class="yr">Start</span></div>')+
       M.map(function(m,i){ var done=m[0]<=DAY, b=BEN[m[1]];
         return '<button type="button" class="nd'+(done?' done':'')+(b.c==='r'?' rw':'')+'" style="left:'+((i+1)*NODE_W)+'px" data-pop="'+i+'" aria-label="Day '+m[0]+', '+b.n+'"><i>'+(done?I.check:'')+'</i><span class="lb">'+m[0]+CH+'</span>'+(YRS[m[0]]?'<span class="yr">'+YRS[m[0]]+'</span>':'')+'</button>'; }).join('')+
       '<div class="ndsoon" style="left:'+(w+tail-NODE_W*1.3)+'px"><i></i><span class="lb">More</span><span class="yr">Coming soon</span></div>'+
     '</div></div>';
   }
   /* a benefit is Active while it is booked or running: hold booked, pay-later day taken, EMI week with parts still to pay */
-  function isActive(k){ return (k==='hold'&&!!S.hold)||(k==='pl'&&!!S.pl)||(k==='emi'&&!!S.emi); }
+  function isActive(k){ return (k==='hold'&&!!S.hold)||(k==='pl'&&!!S.pl)||(k==='emi'&&!!S.emi)||(k==='free'&&!!S.free)||(k==='unlock'&&!!(S.unlock&&S.unlock.running)); }
   function used(k){
     if(k==='unlock') return {t:'Always on'};
-    if(EARNED[k]) return {t:(EARNED[k]-(S.saved[k]||0))+'/'+EARNED[k]+' used'};
+    if(S.earned[k]) return {t:(S.earned[k]-(S.saved[k]||0))+'/'+S.earned[k]+' used'};
     return {t:'Locked',locked:true};
   }
   SCR.days=function(){
@@ -7922,17 +8102,31 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     '</div>';
   };
   /* after the screen is drawn: put "You" about a third of the way into the track */
-  function trackScroll(el){ var t=el.querySelector('.bdf-trk'), y=el.querySelector('.bdf-trk .you'); if(t&&y) t.scrollLeft=Math.max(0,y.offsetLeft-t.clientWidth*0.35); }
+  function trackScroll(el){ var t=el.querySelector('.bdf-trk'), y=el.querySelector('.bdf-trk .you'), l=el.querySelector('.bdf-trk .launch'); if(!t||!y) return;
+    var at=y.offsetLeft-t.clientWidth*0.35; if(l) at=Math.min(at,l.offsetLeft-t.clientWidth*0.3); t.scrollLeft=Math.max(0,at); }
   /* milestone popup, as in the earlier prototype */
   function closePop(){ var r=root&&root.lastElementChild; if(!r) return; [].forEach.call(r.querySelectorAll('.bdf-dim,.bdf-pop'),function(x){x.remove();}); panelSync(); }
+  function openLaunchPop(){
+    var scr=root.lastElementChild, node=scr.querySelector('.bdf-trk .launch'); if(!node) return; closePop();
+    var dim=document.createElement('button'); dim.className='bdf-dim'; dim.setAttribute('aria-label','Close'); dim.dataset.a='pop-x';
+    var p=document.createElement('div'); p.className='bdf-pop'; p.setAttribute('role','dialog'); p.setAttribute('aria-label','Launch day');
+    p.innerHTML='<span class="caret"></span><div class="ph"><h3>Launch day</h3><span class="bdf-tag n">7 Dec</span><button type="button" class="x" data-a="pop-x" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>'+
+      '<p class="bdf-pop-p">You had '+S.launch+' Bounce Days when Bounce Days started. As a thank you, you got 1 Hold EV, 1 Pay later and 1 EMI week.</p>';
+    scr.appendChild(dim); scr.appendChild(p);
+    var sr=scr.getBoundingClientRect(), nr=node.querySelector('i').getBoundingClientRect();
+    p.style.top=(nr.bottom-sr.top+14)+'px';
+    var cx=nr.left+nr.width/2-sr.left-16; p.querySelector('.caret').style.left=Math.max(18,Math.min(cx,p.offsetWidth-18))+'px';
+    p.querySelector('.x').focus(); panelSync();
+  }
   function openPop(i){
     var scr=root.lastElementChild, node=scr.querySelectorAll('.bdf-trk .nd')[i]; if(!node) return; closePop();
     var m=trackMs()[i], b=BEN[m[1]], done=m[0]<=DAY;
-    var chip=done?'<span class="bdf-tag n">Before 7 Dec</span>':'<span class="bdf-tag '+(b.c==='r'?'r':'g')+'">'+inDays(m[0])+'</span>';
+    var pre=done&&S.launch&&m[0]<=S.launch; /* existing rider: milestones before launch day are covered by the Thank You benefits */
+    var chip=done?'<span class="bdf-tag '+(pre?'n':'g')+'">'+(pre?'Before launch day':'Unlocked')+'</span>':'<span class="bdf-tag '+(b.c==='r'?'r':'g')+'">'+inDays(m[0])+'</span>';
     var dim=document.createElement('button'); dim.className='bdf-dim'; dim.setAttribute('aria-label','Close'); dim.dataset.a='pop-x';
     var p=document.createElement('div'); p.className='bdf-pop'; p.setAttribute('role','dialog'); p.setAttribute('aria-label','Day '+m[0]);
     p.innerHTML='<span class="caret"></span><div class="ph"><h3>Day '+m[0]+'</h3>'+chip+'<button type="button" class="x" data-a="pop-x" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>'+
-      '<button type="button" class="bdf-row" data-go="detail" data-k="'+m[1]+'" data-day="'+(done?'':m[0])+'">'+ic(m[1])+'<span class="bdf-tx"><span class="h">'+b.n+'</span></span><span class="q2">'+(done?'Covered by your Thank You benefits':'+1')+'</span>'+I.chev+'</button>';
+      '<button type="button" class="bdf-row" data-go="detail" data-k="'+m[1]+'" data-day="'+(done?'':m[0])+'">'+ic(m[1])+'<span class="bdf-tx"><span class="h">'+b.n+'</span></span><span class="q2">'+(pre?'Covered by your Thank You benefits':'+1')+'</span>'+I.chev+'</button>';
     scr.appendChild(dim); scr.appendChild(p);
     var sr=scr.getBoundingClientRect(), nr=node.querySelector('i').getBoundingClientRect();
     p.style.top=(nr.bottom-sr.top+14)+'px';
@@ -7941,6 +8135,7 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   }
 
   SCR.detail=function(p){
+    if(PAGE4[p.k]) return PAGE4[p.k]();
     if(p.k==='hold') return holdPage();
     var k=p.k, b=BEN[k], st=status(k), body='', foot='';
     var e=S.expiry, e24=add(e,24);
@@ -7988,8 +8183,9 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   };
 
   SCR.done=function(p){
+    if(DONE4[p.k]) return DONE4[p.k]();
     if(p.k==='hold') return '<div class="bdf-done"><span class="ok">'+I.check+'</span><h1>Your EV is on Hold EV</h1>'+
-      '<p>Your EV will be locked soon. You can keep it with you, no need to return it.</p>'+
+      '<p>'+(S.mode==='expired'?'Your EV stays locked with you. No need to return it.':'Your EV will be locked soon. You can keep it with you, no need to return it.')+'</p>'+
       '<div class="bdf-done-box">'+holdSteps(true)+holdBooking()+'</div></div>'+
       '<div class="bdf-foot"><button type="button" class="bdf-btn" data-a="to-home">Go to home</button></div>';
     var D={
@@ -8014,6 +8210,11 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     'pay-dues':function(){ return {h:'Clear your dues?',p:'Pay-later dues have to be cleared before your next recharge.',l:[['Pay-later day',rupee(S.due)],['To pay',rupee(S.due)]],pay:S.due}; },
     'recharge':function(){ return {h:'Recharge',p:'Opens the plans page (not in this prototype).',l:[],cta:'OK'}; }
   };
+  SHEET.pl=plSheet; SHEET.emi=emiSheet; SHEET.unlock=unlockSheet; SHEET.free=freeSheet; SHEET['pay-dues']=duesSheet;
+  SHEET['emi-next']=function(){ return emiPartSheet(false); }; SHEET['emi-all']=function(){ return emiPartSheet(true); };
+  SHEET['dues-paid']=function(){ return sheetDone('Dues paid','You have no dues now. You can use your benefits or recharge any plan.'); };
+  SHEET['emi-part-paid']=function(){ return sheetDone('Part '+SHEET_CTX.part+' paid','Your plan now runs till '+fmt(SHEET_CTX.end)+'.',infoNote('<b>Next part due on '+fmt(SHEET_CTX.end)+'.</b> Pay it by then to keep riding.')); };
+  SHEET['emi-complete']=function(){ return sheetDone('EMI week complete','All 4 parts are paid. Your 7-day plan runs till '+fmt(SHEET_CTX.end)+'.'); };
   function closeSheet(silent){ var w=root&&root.querySelector('.bdf-wrap'); if(w) w.remove(); if(root&&!stack.length) root.classList.remove('on'); if(!silent) panelSync(); }
   function openSheet(a){
     ensureRoot(); var s=SHEET[a](); closeSheet(true); var host=stack.length?root.lastElementChild:root; if(!stack.length) root.classList.add('on');
@@ -8022,12 +8223,14 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     w.innerHTML='<button class="hx-scrim" aria-label="Close" data-a="x"></button><div class="hx-sheet" role="dialog" aria-modal="true" aria-labelledby="bdf-sh">'+
       '<div style="padding:8px 0 0"><span class="hx-sheet-grab" aria-hidden="true"></span></div>'+
       '<div class="hx-sheet-body">'+(s.h?'<h2 id="bdf-sh">'+s.h+'</h2>':'')+(s.html||('<p class="sp">'+s.p+'</p>'+(s.l.length?lines(s.l,true):'')))+(s.plain?'':pay)+'</div>'+
-      '<div class="bdf-foot"><button type="button" class="bdf-btn" data-a="ok">'+(s.cta||'Pay '+rupee(s.pay))+'</button>'+(s.no?'<button type="button" class="bdf-btn bdf-btn--s" data-a="x">'+s.no+'</button>':'')+'</div></div>';
+      '<div class="bdf-foot"><button type="button" class="bdf-btn" data-a="ok">'+(s.cta||'Pay '+rupee(s.pay))+'</button>'+(s.no?'<button type="button" class="bdf-btn bdf-btn--s" data-a="'+(s.noA||'x')+'">'+s.no+'</button>':'')+'</div></div>';
     if(!s.h) w.querySelector('.hx-sheet').setAttribute('aria-label',s.label||'');
     w.dataset.act=a; host.appendChild(w); w.querySelector('[data-a="ok"]').focus(); panelSync();
   }
   function confirm(a,btn){
     function go(){
+      if(retOk(a)) return;
+      if(act4(a)) return;
       if(a==='hold'){ USE.hold(); replaceTop('done',{k:'hold'}); }
       else if(a==='pl'){ USE.pl(); replaceTop('done',{k:'pl'}); }
       else if(a==='emi'){ USE.emi(); replaceTop('done',{k:'emi'}); }
@@ -8051,15 +8254,22 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     if(!stack.length && e.target.closest && (e.target.closest('#scr .bdc')||e.target.closest('#ea-qa [data-k="days"]'))){
       e.stopPropagation(); e.preventDefault(); push('days'); return;
     }
+    if(!stack.length && e.target.closest && e.target.closest('#ea-qa [data-k="submit"]')){
+      e.stopPropagation(); e.preventDefault(); if(S.ret&&S.ret.raised) push('ret-done'); else { S.ret={}; push('ret'); } return;
+    }
     if(!stack.length && S.hold && e.target.closest && e.target.closest('#scr .hd-strip .b-button')){ e.stopPropagation(); e.preventDefault(); openSheet('end-hold'); return; }
     if(!root||!root.contains(e.target)) return;
     var g=e.target.closest('[data-go]'), a=e.target.closest('[data-a]');
     if(a){
       var v=a.dataset.a;
+      if(retAct(v,a)) return;
       if(v==='back') back();
       else if(v==='pop-x') closePop();
+      else if(v==='launch-pop') openLaunchPop();
       else if(v==='how'){ var sc=root.lastElementChild, h=sc.querySelector('[data-how]'); if(h) sc.querySelector('.bdf-body').scrollTo({top:h.offsetTop-8,behavior:'smooth'}); }
       else if(v==='x') closeSheet();
+      else if(v==='find-hub') toast('Opens the nearest hub in Maps (not in this prototype)');
+      else if(v==='add-km') toast('Opens add km (not in this prototype)');
       else if(v==='ok') confirm(a.closest('.bdf-wrap').dataset.act,a);
       else if(v==='to-days'){ stack=[{n:'days'}]; draw(false); }
       else if(v==='to-home'){ home(); if(S.hold) clickHidden('.hd-panel .qa-seg button[data-v="running"]'); }
@@ -8092,22 +8302,27 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   function infoNote(txt,warn){ return '<div class="bdf-note2'+(warn?' warn':'')+'">'+I.info+'<span>'+txt+'</span></div>'; }
 
   var HOLD_HOW=[
-    ['Hold EV.','Your EV is locked for 24 hours. The hold starts when your EV locks after you choose Hold EV.'],
+    ['Hold EV.','Your EV is locked for 24 hours. The hold starts when your EV locks after you choose Hold EV. If your plan has already ended, it counts from the time it ended.'],
     ['No return.','Keep the EV with you. You don’t need to return it at a hub.'],
     ['Unlock any time.','You can unlock your EV any time during the 24 hours. Tap End Hold to unlock it.'],
     ['No cancellation.','Once you choose Hold EV and pay ₹150, the hold can’t be cancelled.'],
+    ['Dues first.','If you have Pay later dues, pay them before you choose Hold EV.'],
     ['Bounce Days.','Your hold day counts towards your Bounce Days.'],
     ['No limits.','You earned this benefit, so there are no usage limits. When a hold is over, you can choose Hold EV again if you have one available.']];
   function holdKey(){
     var x=S.mode==='expired';
-    if(!S.hold) return S.saved.hold>0?(x?'hold-exp':'hold'):'hold-none';
+    if(!S.hold) return S.saved.hold>0?(S.due?'hold-due':(x?'hold-exp':'hold')):'hold-none';
     return x?'hold-exp-run':'hold-run';
   }
   function holdRows(paid){
-    var x=S.mode==='expired', now=x?NOW_EXP:NOW_ACT, h=S.hold, from=h?h.from:now, to=h?h.to:add(now,24);
+    var x=S.mode==='expired', now=x?PLAN_END:NOW_ACT, h=S.hold, from=h?h.from:now, to=h?h.to:add(now,24);
+    if(x) return [[paid?'Hold EV counted from':'Hold EV counts from',fmt(from),'When your plan expired'],
+      ['Hold EV ends',fmt(to),'Your EV stays locked. Recharge to unlock it'],
+      ['Your booking extends to',fmt(add(PLAN_END,24)),'Your plan extends by the time your EV is on Hold EV'],
+      [paid?'Hold fee paid':'Hold fee','₹150']];
     return [[paid?'Hold EV started':'Hold EV starts',fmt(from),paid?'Your EV locked when you opted for Hold EV':'When you opt for Hold EV'],
       ['Hold EV ends, EV unlocks',fmt(to),'You can unlock before this time by ending Hold EV'],
-      ['Your booking extends to',fmt(add(PLAN_END,24)),x?'Your plan already expired on '+fmt(PLAN_END):'Your plan extends by the time your EV is on Hold EV'],
+      ['Your booking extends to',fmt(add(PLAN_END,24)),'Your plan extends by the time your EV is on Hold EV'],
       [paid?'Hold fee paid':'Hold fee','₹150']];
   }
   function holdPage(){
@@ -8118,8 +8333,8 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
       foot='<button type="button" class="bdf-btn" data-a="end-hold">End Hold</button>';
     } else if(n>0){
       tag='<span class="bdf-tag g">'+n+' available</span>';
-      box=detailBox('Demo: If you opt for Hold EV now',holdRows(false).concat([['Available',n+' Hold EV']]));
-      foot='<button type="button" class="bdf-btn" data-a="hold">Hold EV for ₹150</button>';
+      box=detailBox('Demo: If you opt for Hold EV now',holdRows(false).concat([['Available',n+' Hold EV']]),S.due?duesNote():'');
+      foot=S.due?'<button type="button" class="bdf-btn" data-a="pay-dues">Pay '+rupee(S.due)+' dues first</button>':'<button type="button" class="bdf-btn" data-a="hold">Hold EV for ₹150</button>';
     } else {
       tag='<span class="bdf-tag n">0 available</span>';
       box=detailBox('Your next Hold EV',[['Available','0 Hold EV'],['Next Hold EV','Day '+nx,inDays(nx)],['Hold fee','₹150']]);
@@ -8132,13 +8347,14 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   }
   /* Hold EV sheet: what happens (starts, ends), booking, fee */
   function holdSteps(noSub){
-    var x=S.mode==='expired', now=S.hold?S.hold.from:(x?NOW_EXP:NOW_ACT);
-    var steps=[['Hold EV starts, now',fmt(now),'Your EV locks'],['Hold EV ends, EV unlocks',fmt(add(now,24)),'24 hours later']];
+    var x=S.mode==='expired', now=S.hold?S.hold.from:(x?PLAN_END:NOW_ACT);
+    var steps=x?[['Hold EV counts from',fmt(now),'When your plan expired'],['Hold EV ends',fmt(add(now,24)),'Your EV stays locked till you recharge']]
+               :[['Hold EV starts, now',fmt(now),'Your EV locks'],['Hold EV ends, EV unlocks',fmt(add(now,24)),'24 hours later']];
     return '<div class="bdf-tl2">'+steps.map(function(r,i){ return '<div class="st'+(i?' last':'')+'"><span class="dot"></span><span class="l"><b>'+r[0]+'</b>'+(noSub?'':'<small>'+r[2]+'</small>')+'</span><span class="v">'+r[1]+'</span></div>'; }).join('')+
-      '<p class="tl-note">You can unlock it before this by tapping End Hold.</p></div>';
+      '<p class="tl-note">'+(x?'You can end it before this by tapping End Hold.':'You can unlock it before this by tapping End Hold.')+'</p></div>';
   }
   function holdBooking(){
-    return S.mode==='expired'?infoNote('<b>Your plan expired on '+fmt(PLAN_END)+'.</b> After Hold EV ends, your EV stays locked. Recharge to unlock it, after ending Hold EV.',true)
+    return S.mode==='expired'?infoNote('<b>Your plan expired on '+fmt(PLAN_END)+'.</b> Hold EV counts from then. Your booking extends to '+fmt(add(PLAN_END,24))+'. After Hold EV ends, your EV stays locked. Recharge to unlock it, after ending Hold EV.',true)
       :infoNote('<b>Your booking extends to '+fmt(add(PLAN_END,24))+'.</b> Your plan extends by the time your EV is on Hold EV.');
   }
   function holdSheetBody(){
@@ -8166,7 +8382,435 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     [].forEach.call(document.querySelectorAll('#scr .hd-strip .b-button, #scr .hd-sheet .hd-btn'),function(b){ if(/^End hold$/.test(b.textContent)) b.textContent='End Hold'; });
     var t=document.querySelector('#scr .hd-strip .hd-t'); if(t&&S.hold){ var want='On Hold EV till '+fmt(S.hold.to); if(t.textContent!==want) t.textContent=want; }
   }
-  var eq=0; new MutationObserver(function(){ if(eq) return; eq=requestAnimationFrame(function(){ eq=0; patchEndHold(); }); }).observe(document.documentElement,{childList:true,subtree:true});
+  var eq=0; new MutationObserver(function(){ if(eq) return; eq=requestAnimationFrame(function(){ eq=0; patchEndHold(); patchReturnTile(); }); }).observe(document.documentElement,{childList:true,subtree:true});
+
+  /* ===================================================================================================
+     Pay later, EMI week, 2 hrs EV unlock, Free day (8 Dec 2026). Same structure as Hold EV:
+     header (name + tag) → pitch box (question + 2 ticks) → "Demo: If you … now" box (or "Your Active … Details")
+     → extra box where needed → How it works → CTA → half-screen sheet → success screen (one "Go to home").
+     Payments made from inside a page (dues, EMI parts) end in a success bottom sheet.
+     Rules: doc tab "Benefits - Policy & Engg details", unless noted "decided" (to review with the owner).
+     =================================================================================================== */
+  var PL_PRICE=340, PARTS, EMI_TOTAL;
+  /* owner, 8 Dec: the 7-day plan price is the rider's last 7-day plan (S.last7) if any, else ₹2,199.
+     Split into 4 parts, rounded up, the last part takes the remainder (₹2,199 = 550+550+550+549). */
+  function emiPrice(){ EMI_TOTAL=(S&&S.last7)||2199; var p=Math.ceil(EMI_TOTAL/4); PARTS=[p,p,p,EMI_TOTAL-3*p]; }
+  function hrs(a,b){ var h=(b-a)/H; return (Math.round(h*2)/2)+' hours'; }
+  function nowT(){ return S.mode==='expired'?NOW_EXP:NOW_ACT; }
+  function pitch(q,pts){ return '<div class="bdf-pitch"><p class="q">'+q+'</p><ul>'+pts.map(function(t){ return '<li>'+I.check+'<span>'+t+'</span></li>'; }).join('')+'</ul></div>'; }
+  function tagG(t){ return '<span class="bdf-tag g">'+t+'</span>'; }
+  function tagN(t){ return '<span class="bdf-tag n">'+t+'</span>'; }
+  /* step box: [label, value, sub, dot] — dot: 'r' red, 'g' green, 'n' grey; default first red, last green */
+  function stepBox(steps,noSub,note){
+    return '<div class="bdf-tl2">'+steps.map(function(r,i){ var d=r[3]||(i===steps.length-1?'g':'r');
+      return '<div class="st'+(i===steps.length-1?' last':'')+'"><span class="dot d-'+d+'"></span><span class="l"><b>'+r[0]+'</b>'+(noSub||!r[2]?'':'<small>'+r[2]+'</small>')+'</span><span class="v">'+r[1]+'</span></div>'; }).join('')+
+      (note?'<p class="tl-note">'+note+'</p>':'')+'</div>';
+  }
+  function page(name,tag,pq,pp,boxes,how,foot){
+    return head(name,tag)+'<div class="bdf-body bdf-body--b">'+pitch(pq,pp)+boxes.join('')+howBox(how)+'</div>'+(foot?'<div class="bdf-foot">'+foot+'</div>':'');
+  }
+  function btn(a,t,dis){ return '<button type="button" class="bdf-btn"'+(dis?' disabled':' data-a="'+a+'"')+'>'+t+'</button>'; }
+  function btn2(a,t){ return '<button type="button" class="bdf-btn bdf-btn--s" data-a="'+a+'">'+t+'</button>'; }
+  function success(title,text,box,note){
+    return '<div class="bdf-done"><span class="ok">'+I.check+'</span><h1>'+title+'</h1><p>'+text+'</p>'+
+      '<div class="bdf-done-box">'+(box||'')+(note||'')+'</div></div><div class="bdf-foot"><button type="button" class="bdf-btn" data-a="to-home">Go to home</button></div>';
+  }
+  function sheetDone(title,text,note,cta){
+    return {h:'',label:title,cls:'done',plain:true,cta:cta||'Done',html:'<div class="bdf-sdone"><span class="ok">'+I.check+'</span><h2>'+title+'</h2><p>'+text+'</p></div>'+(note||'')};
+  }
+  function duesNote(){ return infoNote('<b>Pay your '+rupee(S.due)+' Pay later dues first.</b> You can use this once your dues are paid.',true); }
+  function expiredNote(what){ var left=hrs(NOW_EXP,add(PLAN_END,24));
+    return infoNote('<b>Your plan expired on '+fmt(PLAN_END)+'.</b> '+what+' counts from then, so you get '+left+' of riding.',true); }
+
+  /* ---------------- Pay later ---------------- */
+  var PL_HOW=[
+    ['Ride now.','Get a 1-day plan with 100 km. Nothing to pay now.'],
+    ['Starts after your plan.','It starts when your current plan ends, so your EV keeps running. If your plan has already ended, it counts from the time it ended.'],
+    ['Pay later.','₹340 is added to your dues. Pay it any time from the app, before your next recharge.'],
+    ['Need more km?','Add km to this plan as usual.'],
+    ['Dues first.','You can use Pay later again only after paying your earlier Pay later dues.'],
+    ['If you don’t pay.','When the Pay later day ends, your EV locks like any plan. If you return the EV, the dues are taken from your deposit.'],
+    ['Bounce Days.','Your Pay later day counts towards your Bounce Days.'],
+    ['No limits.','You earned this benefit, so there are no usage limits. If you have more Pay later days, you can use them one after another. Your dues add up.']];
+  function plKey(){ var x=S.mode==='expired'; if(S.pl) return 'pl-run'; if(S.saved.pl>0) return S.due?'pl-due':(x?'pl-exp':'pl'); return 'pl-none'; }
+  function plPage(){
+    var x=S.mode==='expired', n=S.saved.pl, nx=nextOf('pl'), from=PLAN_END, to=add(PLAN_END,24), tag, boxes, foot;
+    if(S.pl){
+      tag=tagG('Active');
+      boxes=[detailBox('Your Active Pay later Details',[
+        ['Pay later day starts',fmt(S.pl.from),x?'When your plan expired':'When your plan ends'],
+        ['Pay later day ends',fmt(S.pl.to),'Recharge before this to keep riding'],
+        ['Plan','1 day, 100 km','Add km if you need more'],
+        ['Your dues',rupee(S.due),'Pay before your next recharge']])];
+      foot=btn('pay-dues','Pay '+rupee(S.due)+' now');
+    } else if(n>0){
+      tag=tagG(n+' available');
+      var rows=x?[['Pay later day starts',fmt(from),'EV unlocks in 5 min, after you use Pay later'],['Pay later day ends',fmt(to),'You get '+hrs(NOW_EXP,to)+' of riding']]
+               :[['Pay later day starts',fmt(from),'When your current plan ends'],['Pay later day ends',fmt(to),'24 hours later']];
+      rows=rows.concat([['Plan','1 day, 100 km','Add km if you need more'],['Pay now','₹0'],['Added to your dues','₹340','Pay before your next recharge'],['Available',n+' Pay later']]);
+      boxes=[detailBox('Demo: If you use Pay later now',rows,S.due?duesNote():'')];
+      foot=S.due?btn('pay-dues','Pay '+rupee(S.due)+' dues first'):btn('pl','Use Pay later');
+    } else {
+      tag=tagN('0 available');
+      boxes=[detailBox('Your next Pay later',[['Available','0 Pay later'],['Next Pay later','Day '+nx,inDays(nx)]])];
+      foot=btn('','Next Pay later on Day '+nx,true);
+    }
+    return page('Pay later',tag,'Short on cash today?',['Ride 1 more day now, pay ₹340 later.','Your EV keeps running, no need to stop work.'],boxes,PL_HOW,foot);
+  }
+  function plSheet(){
+    var x=S.mode==='expired', from=PLAN_END, to=add(PLAN_END,24);
+    var steps=x?[['Pay later day starts',fmt(from),'EV unlocks in 5 min, after you use Pay later'],['Pay later day ends',fmt(to),'1 day, 100 km']]
+               :[['Pay later day starts',fmt(from),'When your plan ends, your EV keeps running'],['Pay later day ends',fmt(to),'1 day, 100 km']];
+    return {h:'Ride 1 more day, pay later',plain:true,big:true,cta:'Use Pay later',html:
+      stepBox(steps,false,'Need more km? You can add km to this plan.')+(x?expiredNote('The Pay later day'):'')+
+      infoNote('<b>₹340 is added to your dues.</b> Pay it any time before your next recharge.')+
+      '<p class="bdf-fine">Nothing to pay now.</p>'};
+  }
+  function plDone(){
+    var x=S.mode==='expired';
+    return success('Pay later added',x?'Your EV will be unlocked in 5 min. Pay ₹340 before your next recharge.':'Your EV keeps running after your plan ends. Pay ₹340 before your next recharge.',
+      stepBox([['Pay later day starts',fmt(S.pl.from)],['Pay later day ends',fmt(S.pl.to)]],true),
+      infoNote('<b>Your dues: '+rupee(S.due)+'.</b> Pay them any time from the app.'));
+  }
+  function duesSheet(){
+    return {h:'Pay your dues',plain:true,pay:S.due,cta:'Pay '+rupee(S.due),html:
+      stepBox([['Pay later dues',rupee(S.due),'For your Pay later day','r']],false,'Once paid, you can use your benefits or recharge any plan.')};
+  }
+
+  /* ---------------- EMI week ---------------- */
+  var EMI_HOW=[
+    ['4 parts.','Get a 7-day plan and pay for it in 4 parts. No extra fee. Only the rent is split.'],
+    ['Part 1 now.','Pay part 1 to start. Your EMI week starts when your current plan ends. If your plan has already ended, it counts from the time it ended.'],
+    ['Pay each part on time.','Parts 2 and 3 each add 1 day. Part 4 adds the last 4 days.'],
+    ['Missed a part?','Your EV locks when a part is not paid on time, just like when a plan ends. Pay the part to unlock it.'],
+    ['Pay early.','You can pay the next part before it is due. Parts are paid one at a time.'],
+    ['Bounce Days.','Every day of your EMI week counts towards your Bounce Days.'],
+    ['Returning early?','No dues for the parts you haven’t paid. Paid days count as 1-day plans, and any extra amount is kept as credit for your next rental.'],
+    ['No limits.','You earned this benefit, so there are no usage limits. When an EMI week is done, you can start another one if you have one available.']];
+  function emiKey(){ var x=S.mode==='expired'; if(S.emi) return 'emi-run'; if(S.saved.emi>0) return S.due?'emi-due':(x?'emi-exp':(S.last7?'emi-last7':'emi')); return 'emi-none'; }
+  function partRows(start,paid,forSheet){ emiPrice();
+    return PARTS.map(function(amt,i){ var n=i+1, due=add(start,24*i), cov=n<4?'Adds 1 day':'Adds the last 4 days, till '+fmt(add(start,168));
+      if(n===1) cov='Rides till '+fmt(add(start,24));
+      var st=n<=paid?'Paid':(n===1?'Pay now':'Pay by '+fmt(due));
+      return ['Part '+n+', '+rupee(amt), n<=paid?'Paid':(n===1&&forSheet?'Now':fmt(due)), st+'. '+cov, n<=paid?'g':(n===paid+1?'r':'n')]; });
+  }
+  function emiPage(){ emiPrice();
+    var x=S.mode==='expired', n=S.saved.emi, nx=nextOf('emi'), start=PLAN_END, tag, boxes, foot;
+    if(S.emi){
+      var paid=S.emi.paid, left=PARTS.slice(paid).reduce(function(a,b){return a+b;},0), nextDue=add(S.emi.start,24*paid);
+      tag=tagG('Active');
+      boxes=[detailBox('Your Active EMI week Details',[
+        ['Paid',rupee(PARTS.slice(0,paid).reduce(function(a,b){return a+b;},0))+' of '+rupee(EMI_TOTAL),paid+' of 4 parts'],
+        ['Next part due',fmt(nextDue),'Part '+(paid+1)+', '+rupee(PARTS[paid])],
+        ['EMI week ends',fmt(add(S.emi.start,168)),'When all 4 parts are paid']]),
+        '<section class="bdf-dsec"><div class="bdf-card bdf-card--rows bdf-card--parts"><h2 class="bdf-bh2">Your 4 parts</h2>'+stepBox(partRows(S.emi.start,paid),false)+'</div></section>'];
+      foot=btn('emi-next','Pay part '+(paid+1)+', '+rupee(PARTS[paid]));
+    } else if(n>0){
+      tag=tagG(n+' available');
+      var rows=[['7-day plan',rupee(EMI_TOTAL),'Actual plan amount applies here'],
+        ['EMI week starts',fmt(start),x?'When your plan expired':'When your current plan ends'],
+        ['EMI week ends',fmt(add(start,168)),'When all 4 parts are paid'],
+        ['Pay now',rupee(PARTS[0]),'Part 1 of 4'],['Available',n+' EMI week']];
+      boxes=[detailBox('Demo: If you start EMI week now',rows,S.due?duesNote():(x?expiredNote('Your EMI week'):'')),
+        '<section class="bdf-dsec"><div class="bdf-card bdf-card--rows bdf-card--parts"><h2 class="bdf-bh2">Your 4 parts</h2>'+stepBox(partRows(start,0),false)+'</div></section>'];
+      foot=S.due?btn('pay-dues','Pay '+rupee(S.due)+' dues first'):btn('emi','Start EMI week');
+    } else {
+      tag=tagN('0 available');
+      boxes=[detailBox('Your next EMI week',[['Available','0 EMI week'],['Next EMI week','Day '+nx,inDays(nx)]])];
+      foot=btn('','Next EMI week on Day '+nx,true);
+    }
+    return page('EMI week',tag,'Can’t pay for 7 days at once?',['Get a 7-day plan and pay for it in 4 parts.','No extra fee. Pay part 1 now, the rest one by one.'],boxes,EMI_HOW,foot);
+  }
+  function emiSheet(){ emiPrice();
+    var x=S.mode==='expired';
+    return {h:'Start your EMI week',plain:true,big:true,pay:PARTS[0],cta:'Pay '+rupee(PARTS[0])+' and start EMI week',html:
+      stepBox(partRows(PLAN_END,0,true),false)+(x?expiredNote('Your EMI week'):'')+
+      infoNote('<b>Pay each part by its time.</b> If a part isn’t paid on time, your EV locks, just like when a plan ends.')+
+      '<p class="bdf-fine">No extra fee. You can pay the next part early.</p>'};
+  }
+  function emiDone(){ emiPrice();
+    var nd=add(S.emi.start,24);
+    return success('EMI week started','Part 1 is paid. Pay part 2 by '+fmt(nd)+' to keep riding.',
+      stepBox(partRows(S.emi.start,1).map(function(r){ return [r[0],r[1],'',r[3]]; }),true),
+      infoNote('<b>Your EMI week ends on '+fmt(add(S.emi.start,168))+'</b> when all 4 parts are paid.'));
+  }
+  function emiPartSheet(all){ emiPrice();
+    var paid=S.emi.paid, amt=all?PARTS.slice(paid).reduce(function(a,b){return a+b;},0):PARTS[paid];
+    var newEnd=all?add(S.emi.start,168):(paid===3?add(S.emi.start,168):add(S.emi.start,24*(paid+1)));
+    return {h:all?'Pay all remaining parts':'Pay part '+(paid+1),plain:true,pay:amt,cta:'Pay '+rupee(amt),html:
+      stepBox([[all?'Parts '+(paid+1)+' to 4':'Part '+(paid+1),rupee(amt),all?'Your EMI week is fully paid':(paid===3?'Adds the last 4 days':'Adds 1 day'),'r'],['Your plan runs till',fmt(newEnd),'','g']],false)};
+  }
+
+  /* ---------------- 2 hrs EV unlock ---------------- */
+  var UNLOCK_HOW=[
+    ['Unlock for 2 hours.','When your plan has ended and your EV is locked, you can unlock it for 2 hours.'],
+    ['Return at any hub.','Ride to any Bounce hub and return the EV there. No need to wait for our team.'],
+    ['₹100 from your deposit.','₹100 is held from your deposit. You get it back if you recharge.'],
+    ['Once every 24 hours.','You can unlock again 24 hours after your last unlock.'],
+    ['Keep what you earned.','Returning the EV keeps your Bounce Days and saved benefits.'],
+    ['Dues first.','If you have Pay later dues, pay them before you unlock.'],
+    ['Not returned in time?','Your EV locks again after 2 hours. If you don’t recharge, our team collects it as usual.'],
+    ['Bounce Days.','The 2 hours don’t add a Bounce Day.']];
+  function unlockKey(){ var x=S.mode==='expired'; if(!x) return 'unlock'; if(S.unlock&&S.unlock.running) return 'unlock-run'; if(S.unlock) return 'unlock-used'; return S.due?'unlock-due':'unlock-exp'; }
+  function unlockPage(){
+    var x=S.mode==='expired', tag, boxes, foot, u=S.unlock;
+    if(!x){
+      tag=tagN('After your plan ends');
+      boxes=[detailBox('Demo: When your plan ends',[['Your plan ends',fmt(PLAN_END),'Your EV locks then'],['Unlock for','2 hours','Starts when you tap Unlock EV'],['Deposit hold','₹100','Returned if you recharge'],['Return at','Any Bounce hub']])];
+      foot=btn('','Available after your plan ends',true);
+    } else if(u&&u.running){
+      tag=tagG('Active');
+      boxes=[detailBox('Your Active 2 hrs EV unlock Details',[['EV unlocked',fmt(u.from)],['EV locks again',fmt(u.to),'Return the EV before this'],['Deposit hold','₹100','Returned if you recharge'],['Return at','Any Bounce hub']],
+        infoNote('<b>Changed your mind?</b> Recharge any time. Your ₹100 comes back and your EV stays unlocked.'))];
+      foot=btn('find-hub','Find nearest hub');
+    } else if(u){
+      tag=tagN('Used');
+      boxes=[detailBox('Your next unlock',[['Last unlock',fmt(u.from)],['Next unlock',fmt(add(u.from,24)),'One unlock every 24 hours']],
+        infoNote('<b>Your EV is locked again.</b> Recharge to unlock it, or contact support if you need help returning it.',true))];
+      foot=btn('','Next unlock on '+fmt(add(u.from,24)),true);
+    } else {
+      tag=tagG('Available');
+      boxes=[detailBox('Demo: If you unlock now',[['EV unlocks',fmt(NOW_EXP),'Now'],['EV locks again',fmt(add(NOW_EXP,2)),'Return the EV before this'],['Deposit hold','₹100','Returned if you recharge'],['Return at','Any Bounce hub'],['Next unlock','After 24 hours','One unlock every 24 hours']],S.due?duesNote():'')];
+      foot=S.due?btn('pay-dues','Pay '+rupee(S.due)+' dues first'):btn('unlock','Unlock EV for 2 hours');
+    }
+    return page('2 hrs EV unlock',tag,'Plan ended and EV locked?',['Unlock it for 2 hours and return it at any Bounce hub.','Your Bounce Days and saved benefits stay with you.'],boxes,UNLOCK_HOW,foot);
+  }
+  function unlockSheet(){
+    return {h:'Unlock your EV for 2 hours',plain:true,big:true,cta:'Unlock EV',html:
+      stepBox([['EV unlocks, now',fmt(NOW_EXP),'Ride to any Bounce hub'],['EV locks again',fmt(add(NOW_EXP,2)),'2 hours later']],false,'Return the EV at any Bounce hub before it locks.')+
+      infoNote('<b>₹100 is held from your deposit.</b> You get it back if you recharge.')+
+      '<p class="bdf-fine">Your Bounce Days and saved benefits stay with you after you return the EV.</p>'};
+  }
+  function unlockDone(){
+    return success('Your EV is unlocked','Ride to any Bounce hub and return the EV by '+fmt(S.unlock.to).split(', ')[1]+'.',
+      stepBox([['EV unlocks, now',fmt(S.unlock.from)],['EV locks again',fmt(S.unlock.to)]],true,'Return the EV at any Bounce hub before it locks.'),
+      infoNote('<b>Your '+DAY+' Bounce Days and saved benefits stay with you.</b>'));
+  }
+
+  /* ---------------- Free day ---------------- */
+  var FREE_HOW=[
+    ['Free.','24 hours of riding with 100 km. Nothing to pay.'],
+    ['Starts after your plan.','It starts when your current plan ends, so your EV keeps running. If your plan has already ended, it counts from the time it ended.'],
+    ['Dues first.','If you have Pay later dues, pay them before using a Free day.'],
+    ['More km.','Above 100 km, add km at the usual price, or your EV locks.'],
+    ['Returning early?','If you return the EV before the Free day ends, the unused time is lost.'],
+    ['Bounce Days.','Your Free day counts towards your Bounce Days.'],
+    ['No limits.','You earned this benefit, so there are no usage limits. Have more than one? Use them one after another.']];
+  function freeKey(){ var x=S.mode==='expired'; if(S.free) return 'free-run'; if(S.saved.free>0) return S.due?'free-due':(x?'free-exp':'free'); return 'free-none'; }
+  function freePage(){
+    var x=S.mode==='expired', n=S.saved.free, nx=nextOf('free'), from=PLAN_END, to=add(PLAN_END,24), tag, boxes, foot;
+    if(S.free){
+      tag=tagG('Active');
+      boxes=[detailBox('Your Active Free day Details',[['Free day starts',fmt(S.free.from),x?'When your plan expired':'When your plan ends'],['Free day ends',fmt(S.free.to),'Recharge before this to keep riding'],['Km included','100 km','Add more km at the usual price']])];
+      foot=btn('add-km','Add km');
+    } else if(n>0){
+      tag=tagG(n+' available');
+      var rows=x?[['EV unlocks','Now','As soon as you use your Free day'],['Free day counts from',fmt(from),'When your plan expired'],['Free day ends',fmt(to),'You get '+hrs(NOW_EXP,to)+' of riding']]
+               :[['Free day starts',fmt(from),'When your current plan ends'],['Free day ends',fmt(to),'24 hours later']];
+      rows=rows.concat([['Km included','100 km','Add more km at the usual price'],['You pay','₹0'],['Available',n+' Free day']]);
+      boxes=[detailBox('Demo: If you use your Free day now',rows,S.due?duesNote():'')];
+      foot=S.due?btn('pay-dues','Pay '+rupee(S.due)+' dues first'):btn('free','Use Free day');
+    } else {
+      tag=tagN('0 available');
+      boxes=[detailBox('Your first Free day',[['Available','0 Free day'],['Next Free day','Day '+nx,inDays(nx)]])];
+      foot=btn('','Next Free day on Day '+nx,true);
+    }
+    return page('Free day',tag,'Want a day of riding on us?',['24 hours of riding with 100 km.','Nothing to pay.'],boxes,FREE_HOW,foot);
+  }
+  function freeSheet(){
+    var x=S.mode==='expired', from=PLAN_END, to=add(PLAN_END,24);
+    var steps=x?[['EV unlocks, now',fmt(NOW_EXP),'Free day counts from '+fmt(from)],['Free day ends',fmt(to),'100 km included']]
+               :[['Free day starts',fmt(from),'When your plan ends, your EV keeps running'],['Free day ends',fmt(to),'100 km included']];
+    return {h:'Use your Free day',plain:true,big:true,cta:'Use Free day',html:
+      stepBox(steps,false,'Need more km? Add km at the usual price.')+(x?expiredNote('Your Free day'):'')+
+      infoNote('<b>Nothing to pay.</b> Your Free day comes with 100 km.')+
+      '<p class="bdf-fine">If you return the EV before the Free day ends, the unused time is lost.</p>'};
+  }
+  function freeDone(){
+    var x=S.mode==='expired';
+    return success('Free day added',x?'Your EV will be unlocked in 5 min. Enjoy your free day.':'Your EV keeps running after your plan ends, for 24 more hours.',
+      stepBox(x?[['EV unlocks, now',fmt(NOW_EXP)],['Free day ends',fmt(S.free.to)]]:[['Free day starts',fmt(S.free.from)],['Free day ends',fmt(S.free.to)]],true),
+      infoNote('<b>100 km included.</b> Add more km at the usual price if you need.'));
+  }
+
+  /* ---------------- shared wiring for the four ---------------- */
+  var USE4={
+    pl:function(){ S.pl={from:new Date(PLAN_END),to:add(PLAN_END,24)}; S.expiry=add(PLAN_END,24); S.due+=PL_PRICE; S.saved.pl--; },
+    emi:function(){ S.emi={start:new Date(PLAN_END),paid:1}; S.expiry=add(PLAN_END,24); S.saved.emi--; },
+    unlock:function(){ S.unlock={from:new Date(NOW_EXP),to:add(NOW_EXP,2),running:true}; },
+    free:function(){ S.free={from:new Date(PLAN_END),to:add(PLAN_END,24)}; S.expiry=add(PLAN_END,24); S.saved.free--; }
+  };
+  var PAGE4={pl:plPage,emi:emiPage,unlock:unlockPage,free:freePage}, DONE4={pl:plDone,emi:emiDone,unlock:unlockDone,free:freeDone};
+  var KEY4={pl:plKey,emi:emiKey,unlock:unlockKey,free:freeKey};
+  function act4(a){
+    if(a==='pl'){ USE4.pl(); replaceTop('done',{k:'pl'}); return true; }
+    if(a==='emi'){ USE4.emi(); replaceTop('done',{k:'emi'}); return true; }
+    if(a==='unlock'){ USE4.unlock(); replaceTop('done',{k:'unlock'}); return true; }
+    if(a==='free'){ USE4.free(); replaceTop('done',{k:'free'}); return true; }
+    if(a==='pay-dues'){ S.due=0; S.pl=null; draw(false); openSheet('dues-paid'); return true; }
+    if(a==='emi-next'||a==='emi-all'){ emiPrice(); var all=a==='emi-all'; S.emi.paid=all?4:S.emi.paid+1;
+      var done=S.emi.paid===4, end=done?add(S.emi.start,168):add(S.emi.start,24*S.emi.paid), part=S.emi.paid; S.expiry=end;
+      if(done) S.emi=null; SHEET_CTX.end=end; SHEET_CTX.part=part; draw(false); openSheet(done?'emi-complete':'emi-part-paid'); return true; }
+    if(a==='dues-paid'||a==='emi-part-paid'||a==='emi-complete'){ closeSheet(); return true; }
+    return false;
+  }
+  var SHEET_CTX={};
+
+  /* ===================================================================================================
+     Return EV (8 Dec 2026, v2 after owner review). UX from bounce-days-return-v3, styled like this prototype.
+     Full screens, 3-step progress bar on top (Reason → Keep riding → Reserve), then the success screen.
+       1 Reason: "Why are you returning your EV?" (5 options, "Other" opens an optional note).
+       2 Keep riding: the SAME screen for every reason. Two sections: "Only a short break?" (Hold EV, Pay later,
+         EMI week, Free day) and "Problem with your EV?" (fix on priority, Damage Protection if paid).
+         The section that fits the reason is highlighted: town/break → short break, ev → problem, work/other → none.
+       3 Reserve: ₹500, Bounce adds ₹300. "Your 214 Bounce Days have earned this benefit for you." for every
+         reason except an EV problem.
+       Success: request raised, nearest hub, lock status (plan expired → EV locked → 2 hrs unlock sheet), recharge.
+     =================================================================================================== */
+  var RET_REASONS=[['town','Going out of town'],['break','Taking a break'],['ev','Problem with the EV'],['work','Stopping delivery work'],['other','Other reason']];
+  var PREBOOK=500, CREDIT=300, HUB='HSR Layout Hub', HUB_KM='2.1 km';
+  var I_DIR='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.5 21.5 12 12 21.5 2.5 12z" fill="currentColor"/><path d="M9 15v-2.6c0-.9.7-1.6 1.6-1.6h4.6m-2-2.1 2.1 2.1-2.1 2.1" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var I_LOCK='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  var I_UNLOCK='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 6.8-1.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  var I_BOLT='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2.5 5 13.5h6l-1 8 8-11h-6l1-8z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>';
+  var I_WRENCH='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L13 18a2.1 2.1 0 1 1-3-3l6.7-6.7a4 4 0 0 0-2-2z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M4 20l3.5-3.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>';
+  function R(){ if(!S.ret) S.ret={}; return S.ret; }
+  function hasDP(){ return R().dp!==false; } /* Damage Protection paid on this booking (scenario switch) */
+  function chkList(items){ return '<ul class="bdf-chk">'+items.map(function(x){ return '<li>'+I.tick+'<span><b>'+x[0]+'</b>'+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></li>'; }).join('')+'</ul>'; }
+  function okNote(txt){ return '<div class="bdf-note2 ok">'+I.check+'<span>'+txt+'</span></div>'; }
+  function retHead(step){
+    return head('Return EV')+(step?'<div class="bdf-prog" aria-label="Step '+step+' of 3">'+[1,2,3].map(function(i){ return '<i class="'+(i<=step?'on':'')+'"></i>'; }).join('')+'</div>':'');
+  }
+
+  /* 1. Reason */
+  SCR.ret=function(){
+    var r=R();
+    return retHead(1)+'<div class="bdf-body bdf-body--b">'+
+      '<div class="bdf-qh"><h2>Why are you returning your EV?</h2></div>'+
+      '<div class="bdf-card bdf-rs" role="radiogroup" aria-label="Reason">'+RET_REASONS.map(function(x){
+        var on=r.reason===x[0];
+        return '<button type="button" class="opt'+(on?' on':'')+'" role="radio" aria-checked="'+on+'" data-a="ret-pick" data-v="'+x[0]+'"><span>'+x[1]+'</span><i class="rad"></i></button>'; }).join('')+'</div>'+
+      (r.reason==='other'?'<div class="bdf-card bdf-ta"><label for="ret-note">Tell us more (optional)</label><textarea id="ret-note" rows="3" placeholder="Type here">'+(r.note||'')+'</textarea><small>This helps us serve you better.</small></div>':'')+
+      '</div><div class="bdf-foot">'+btn(r.reason?'ret-next':'','Continue',!r.reason)+'</div>';
+  };
+
+  /* 2. Keep riding: same screen for every reason. Only unlocked benefits; Hold EV first, the rest behind "Other
+     benefits you have". The section that fits the reason is highlighted: town/break → break, ev → problem. */
+  var RET_BEN=[['hold','Hold EV','Keep your EV with you'],['pl','Pay later','Ride now, pay ₹340 later'],['emi','EMI week','7-day plan in 4 parts'],['free','Free day','A day of riding, on us']];
+  function benRow(b){ var n=S.saved[b[0]]||0;
+    return '<button type="button" class="bdf-brow" data-go="detail" data-k="'+b[0]+'">'+ic(b[0])+'<span class="tx"><b>'+b[1]+'</b><small>'+b[2]+'</small></span>'+tagG(n+' available')+I.chev+'</button>'; }
+  SCR['ret-keep']=function(){
+    var r=R(), hl=(r.reason==='town'||r.reason==='break')?'brk':(r.reason==='ev'?'ev':'');
+    var have=RET_BEN.filter(function(b){ return (S.saved[b[0]]||0)>0; });
+    var first=have.filter(function(b){ return b[0]==='hold'; }), more=have.filter(function(b){ return b[0]!=='hold'; });
+    if(!first.length){ first=more.slice(0,1); more=more.slice(1); }
+    var sug='<span class="bdf-sug">Suggested for you</span>';
+    var brk=have.length?'<section class="bdf-card bdf-keep'+(hl==='brk'?' hl':'')+'">'+
+      '<div class="kh"><h2>Only a short break?</h2><p>Your '+DAY+' Bounce Days have earned these benefits.</p></div>'+
+      '<div class="bl">'+first.map(benRow).join('')+'</div>'+
+      (more.length?'<button type="button" class="bdf-more'+(r.more?' open':'')+'" data-a="ret-more" aria-expanded="'+!!r.more+'">Other benefits you have ('+more.length+')'+I.chev+'</button>'+
+        (r.more?'<div class="bl">'+more.map(benRow).join('')+'</div>':''):'')+'</section>':'';
+    var ev='<section class="bdf-card bdf-keep'+(hl==='ev'?' hl':'')+'">'+
+      '<div class="kh"><h2>Problem with your EV?</h2></div>'+
+      (hasDP()?'<div class="bdf-dp"><span class="b">🛡️ Damage Protection: Paid and Active</span><p>No repair costs for you. Don’t lose this protection by returning your EV.</p></div>':'')+
+      '<p class="bdf-sorry">Sorry about the problem with your EV. Let us know, and we promise to fix it this time, on priority.</p>'+
+      btn2('ret-fix',hasDP()?'Get it fixed for free':'Get it fixed')+'</section>';
+    return retHead(2)+'<div class="bdf-body bdf-body--b">'+brk+ev+'</div><div class="bdf-foot">'+btn('ret-to-reserve','No thanks, return EV')+'</div>';
+  };
+  SHEET['ret-fix']=function(){
+    return {h:'Get your EV fixed'+(hasDP()?' for free':''),plain:true,big:true,cta:'Get directions to hub',no:'Call customer support',noA:'ret-call',html:
+      '<div class="bdf-card bdf-ways">'+
+        '<div class="w"><span class="e">🛵</span><span><b>Come to the hub</b><small>Bring your EV to '+HUB+'. We fix your EV first, no waiting.</small></span></div>'+
+        '<div class="w"><span class="e">📞</span><span><b>Or call us</b><small>Our team tells you what to do, step by step.</small></span></div></div>'+
+      (hasDP()?infoNote('<b>You paid for Damage Protection for this booking.</b> No repair costs for you.'):'')};
+  };
+
+  /* 3. Reserve (text and icons from the v3 prototype) */
+  SCR['ret-reserve']=function(){
+    var r=R();
+    var t=function(e,h,s){ return '<div class="r"><span class="e">'+e+'</span><span class="tt">'+h+'<small>'+s+'</small></span></div>'; };
+    return retHead(3)+'<div class="bdf-body bdf-body--b">'+
+      '<div class="bdf-pb">'+(r.reason!=='ev'?'<p class="earn">Your '+DAY+' Bounce Days have earned this benefit for you.</p>':'')+
+        '<p class="big">Reserve your EV with ₹'+PREBOOK+'<br><span>Bounce adds ₹'+CREDIT+'</span></p>'+
+        '<p class="s">₹'+(PREBOOK+CREDIT)+' ready for your next booking, whenever you come back.</p></div>'+
+      '<div class="bdf-card bdf-trust">'+
+        t('✅','No cancellation charges','Cancel anytime from the app')+
+        t('⚡','Instant refund','₹'+PREBOOK+' instantly refunded on cancellation')+
+        t('🛵','EV kept ready','Priority pickup when you’re back')+
+        t('🏅','Continue Bounce Days from '+DAY,'All your earned benefits stay when you’re back')+'</div>'+
+      '</div><div class="bdf-foot">'+btn('ret-reserve-pay','Reserve with ₹'+PREBOOK)+btn2('ret-raise','Skip, return EV')+'</div>';
+  };
+
+  /* Success (text from the v3 prototype) */
+  function lockState(){ if(S.mode!=='expired') return 'ok'; return S.unlock&&S.unlock.running?'soon':'locked'; }
+  function lockCard(){
+    var L=lockState();
+    var top=L==='locked'?['🔒','','EV locked','Unlock it for 2 hrs and return it to a hub.']
+           :L==='soon'?['⏰','EV locks after',fmt(S.unlock.to),'In 2 hrs']
+           :['🔓','EV locks after',fmt(PLAN_END),''];
+    return '<div class="bdf-lockc '+L+'"><div class="lt"><span class="li">'+top[0]+'</span><div>'+(top[1]?'<small>'+top[1]+'</small>':'')+'<b>'+top[2]+'</b>'+(top[3]?'<p>'+top[3]+'</p>':'')+'</div></div>'+
+      (L==='locked'?btn('unlock','🔓 Unlock for 2 hrs'):'')+
+      '<div class="pen"><strong>⚠️ Avoid penalty</strong><span>If not returned to a hub, your deposit, '+DAY+' Bounce Days and earned benefits all reset to 0.</span></div></div>';
+  }
+  SCR['ret-done']=function(){
+    var r=R(), L=lockState();
+    return retHead(0)+'<div class="bdf-body bdf-body--b">'+
+      '<div class="bdf-card bdf-raised"><span class="ok">'+I.check+'</span><h2>Return request raised</h2>'+
+        '<div class="hub"><span class="l"><small>Nearest hub</small><b>'+HUB+'<span>, '+HUB_KM+'</span></b></span><button type="button" class="dir" data-a="ret-dir" aria-label="Directions to '+HUB+'">'+I_DIR+'</button></div>'+
+        '<button type="button" class="any" data-a="ret-hubs">You can return at any Bounce hub. <span>See all hubs ›</span></button>'+
+        '<button type="button" class="cancl" data-a="ret-cancel">Cancel return request</button></div>'+
+      (r.reserved?'<div class="bdf-okband">✅ EV reserved. ₹'+(PREBOOK+CREDIT)+' is ready for your next booking.</div>':'')+
+      lockCard()+
+      (L==='locked'?'':'<div class="bdf-card bdf-unl"><b>EV locked before you reach a hub?</b><p>Unlock again for 2 hrs, and return EV.</p>'+
+        (L==='ok'?'<button type="button" class="bdf-btn bdf-btn--s" data-a="ret-unl-later">Unlock for 2 hrs</button>':btn2('ret-unl-later','Unlock for 2 hrs'))+'</div>')+
+      '<h2 class="bdf-sec2">Changed your mind?</h2>'+
+      '<div class="bdf-card bdf-card--list"><button type="button" class="bdf-lrow" data-a="ret-recharge"><span class="bdf-ic r e">⚡</span><span><b>Recharge</b><small>Pick a plan and keep riding</small></span>'+I.chev+'</button></div>'+
+      '</div><div class="bdf-foot">'+btn('to-home','Go to home')+'</div>';
+  };
+  SHEET['ret-unlocked']=function(){ return sheetDone('Your EV is unlocked','Ride it to a Bounce hub before '+fmt(S.unlock.to)+'.',infoNote('<b>₹100 is held from your deposit.</b> You get it back if you recharge.')); };
+
+  function retRaise(reserved){ var r=R(); r.raised=true; r.reserved=!!reserved; closeSheet(true); stack=[{n:'ret-done'}]; draw(true); }
+  function retAct(v,el){
+    if(v==='ret-pick'){ var r=R(); r.reason=el.dataset.v; draw(false); return true; }
+    if(v==='ret-next'){ push('ret-keep'); return true; }
+    if(v==='ret-to-reserve'){ push('ret-reserve'); return true; }
+    if(v==='ret-raise'){ retRaise(false); return true; }
+    if(v==='ret-reserve-pay'){ el.classList.add('busy'); el.textContent='Paying…'; setTimeout(function(){ retRaise(true); },700); return true; }
+    if(v==='ret-more'){ R().more=!R().more; var b=root.lastElementChild.querySelector('.bdf-body'), y=b.scrollTop; draw(false); root.lastElementChild.querySelector('.bdf-body').scrollTop=y; return true; }
+    if(v==='ret-fix'){ openSheet('ret-fix'); return true; }
+    if(v==='ret-unl-later'){ toast('Available once your EV is locked'); return true; }
+    if(v==='ret-call'){ closeSheet();  toast('Calls customer support (not in this prototype)'); return true; }
+    if(v==='ret-dir'){ toast('Opens directions to '+HUB+' (not in this prototype)'); return true; }
+    if(v==='ret-hubs'){ toast('Shows all Bounce hubs on a map (not in this prototype)'); return true; }
+    if(v==='ret-recharge'){ toast('Opens recharge (not in this prototype)'); return true; }
+    if(v==='ret-cancel'){ S.ret=null; home(); toast('Return request cancelled. Keep riding!'); return true; }
+    return false;
+  }
+  /* sheet buttons: the 2 hrs unlock opened from the success screen comes back to it */
+  function retOk(a){
+    var t=top();
+    if(a==='unlock'&&t&&t.n==='ret-done'){ USE4.unlock(); draw(false); openSheet('ret-unlocked'); return true; }
+    if(a==='ret-unlocked'){ closeSheet(); return true; }
+    if(a==='ret-fix'){ closeSheet(); toast('Opens directions to '+HUB+' (not in this prototype)'); return true; }
+    return false;
+  }
+  document.addEventListener('input',function(e){ if(e.target&&e.target.id==='ret-note') R().note=e.target.value; });
+  function retKey(){
+    var t=top(), r=S.ret||{};
+    if(t.n==='ret') return r.reason==='other'?'ret-other':'ret';
+    if(t.n==='ret-keep'&&r.more) return 'ret-keep-more';
+    if(t.n==='ret-keep') return 'ret-keep-'+(r.reason==='ev'&&r.dp===false?'nodp':r.reason);
+    if(t.n==='ret-reserve') return r.reason==='ev'?'ret-reserve-ev':'ret-reserve';
+    if(t.n==='ret-done'){ if(S.mode==='expired') return S.unlock&&S.unlock.running?'ret-done-unl':'ret-done-exp'; return r.reserved?'ret-done-res':'ret-done'; }
+    return '';
+  }
+  function retSc(ret,n,mode,sheet){ return function(){ reset(mode||'active'); S.ret=ret?JSON.parse(JSON.stringify(ret)):{}; stack=n; draw(!sheet); if(sheet) openSheet(sheet); }; }
+  /* home tile: "Submit EV" → "Return EV" (owner, 8 Dec) */
+  function patchReturnTile(){
+    var b=document.querySelector('#ea-qa [data-k="submit"]'); if(!b) return;
+    var w=document.createTreeWalker(b,NodeFilter.SHOW_TEXT), n; while((n=w.nextNode())){ if(n.nodeValue.indexOf('Submit EV')>-1) n.nodeValue=n.nodeValue.replace('Submit EV','Return EV'); }
+    if(b.getAttribute('aria-label')&&/Submit EV/.test(b.getAttribute('aria-label'))) b.setAttribute('aria-label',b.getAttribute('aria-label').replace('Submit EV','Return EV'));
+  }
 
   /* ---------- home Bounce Days card (variant A): no "in X days" under each box; last box = + icon and "Many more" ---------- */
   var PLUS='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>';
@@ -8181,10 +8825,15 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
 
   /* ---------- side panel: the flow's steps ---------- */
   function clickHidden(sel){ var b=document.querySelector(sel); if(b) b.click(); }
+  /* scenario helpers: open a benefit page in a given plan state, optionally with a sheet on top */
+  function sc(k,mode,setup,sheet){ return function(){ reset(mode||'active'); if(setup) setup(); stack=[{n:'days'},{n:'detail',p:{k:k}}]; draw(!sheet); if(sheet) openSheet(sheet); }; }
+  function scDone(k,mode,setup){ return function(){ reset(mode||'active'); if(setup) setup(); stack=[{n:'days'},{n:'done',p:{k:k}}]; draw(true); }; }
+  function giveFree(){ S.saved.free=1; S.earned.free=1; }
   var STEPS=[
     ['Start',[
       ['home','Home',function(){ reset(); home(); clickHidden('.hd-panel .qa-seg button[data-v="off"]'); }],
       ['days','Bounce Days',function(){ reset(); stack=[{n:'days'}]; draw(true); }],
+      ['days-launch','Bounce Days: existing rider',function(){ reset(); S.launch=204; stack=[{n:'days'}]; draw(true); }],
       ['pop','Milestone, Day 216',function(){ reset(); stack=[{n:'days'}]; draw(false); openPop(LADDER.findIndex(function(m){return m[0]===216;})); }]]],
     ['Hold EV',[
       ['hold','Plan active: details',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }],
@@ -8200,19 +8849,70 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
       ['hold-exp-run','Plan ended: EV on hold',function(){ reset('expired'); USE.hold(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }],
       ['hold-exp-end','Plan ended: End Hold sheet',function(){ reset('expired'); USE.hold(); stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(false); openSheet('end-hold'); }],
       ['hold-exp-ended','Plan ended: Hold EV ended',function(){ reset('expired'); USE.hold(); S.hold=null; home(); openSheet('hold-ended'); }],
+      ['hold-due','With Pay later dues',function(){ reset(); S.due=PL_PRICE; stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }],
       ['hold-none','No Hold EV left',function(){ reset(); S.saved.hold=0; stack=[{n:'days'},{n:'detail',p:{k:'hold'}}]; draw(true); }]]],
     ['Pay later',[
-      ['pl','Pay later details',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'pl'}}]; draw(true); }],
-      ['pl-ok','Confirm',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'pl'}}]; draw(false); openSheet('pl'); }],
-      ['pl-done','Day added',function(){ reset(); USE.pl(); stack=[{n:'days'},{n:'done',p:{k:'pl'}}]; draw(true); }]]],
+      ['pl','Plan active: details',sc('pl')],
+      ['pl-ok','Plan active: Pay later sheet',sc('pl','',null,'pl')],
+      ['pl-done','Plan active: added',scDone('pl','',function(){ USE4.pl(); })],
+      ['pl-run','Active: dues to pay',sc('pl','',function(){ USE4.pl(); })],
+      ['pl-dues','Pay dues sheet',sc('pl','',function(){ USE4.pl(); },'pay-dues')],
+      ['pl-paid','Dues paid',sc('pl','',function(){ USE4.pl(); S.due=0; S.pl=null; },'dues-paid')],
+      ['pl-exp','Plan ended: details',sc('pl','expired')],
+      ['pl-exp-ok','Plan ended: Pay later sheet',sc('pl','expired',null,'pl')],
+      ['pl-exp-done','Plan ended: added',scDone('pl','expired',function(){ USE4.pl(); })],
+      ['pl-due','Dues from an earlier Pay later',sc('pl','',function(){ S.due=PL_PRICE; })],
+      ['pl-none','No Pay later left',sc('pl','',function(){ S.saved.pl=0; })]]],
     ['EMI week',[
-      ['emi','EMI week details',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'emi'}}]; draw(true); }],
-      ['emi-due','With pay-later dues',function(){ reset(); USE.pl(); stack=[{n:'days'},{n:'detail',p:{k:'emi'}}]; draw(true); }],
-      ['emi-pay','Pay part 1',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'emi'}}]; draw(false); openSheet('emi'); }],
-      ['emi-done','EMI week started',function(){ reset(); USE.emi(); stack=[{n:'days'},{n:'done',p:{k:'emi'}}]; draw(true); }]]],
-    ['Not usable yet',[
-      ['helmet','Helmet, Day 240',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'helmet',day:240}}]; draw(true); }],
-      ['unlock','2 hrs EV unlock',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'unlock'}}]; draw(true); }]]]
+      ['emi','Plan active: details',sc('emi')],
+      ['emi-last7','Last 7-day plan was ₹1,999',sc('emi','',function(){ S.last7=1999; })],
+      ['emi-due','With Pay later dues',sc('emi','',function(){ USE4.pl(); })],
+      ['emi-pay','Start EMI week sheet',sc('emi','',null,'emi')],
+      ['emi-done','EMI week started',scDone('emi','',function(){ USE4.emi(); })],
+      ['emi-run','Active: part 2 due',sc('emi','',function(){ USE4.emi(); })],
+      ['emi-next','Pay part 2 sheet',sc('emi','',function(){ USE4.emi(); },'emi-next')],
+      ['emi-next-done','Part 2 paid',sc('emi','',function(){ USE4.emi(); S.emi.paid=2; SHEET_CTX.part=2; SHEET_CTX.end=add(PLAN_END,48); S.expiry=SHEET_CTX.end; },'emi-part-paid')],
+      ['emi-complete','All parts paid',sc('emi','',function(){ USE4.emi(); SHEET_CTX.end=add(PLAN_END,168); S.expiry=SHEET_CTX.end; S.emi=null; },'emi-complete')],
+      ['emi-exp','Plan ended: details',sc('emi','expired')],
+      ['emi-exp-pay','Plan ended: start sheet',sc('emi','expired',null,'emi')],
+      ['emi-none','No EMI week left',sc('emi','',function(){ S.saved.emi=0; })]]],
+    ['2 hrs EV unlock',[
+      ['unlock','Plan active: not yet',sc('unlock')],
+      ['unlock-exp','Plan ended: details',sc('unlock','expired')],
+      ['unlock-pay','Plan ended: unlock sheet',sc('unlock','expired',null,'unlock')],
+      ['unlock-done','EV unlocked',scDone('unlock','expired',function(){ USE4.unlock(); })],
+      ['unlock-run','Active: unlocked',sc('unlock','expired',function(){ USE4.unlock(); })],
+      ['unlock-due','Plan ended: with Pay later dues',sc('unlock','expired',function(){ S.due=PL_PRICE; })],
+      ['unlock-used','Used, EV locked again',sc('unlock','expired',function(){ USE4.unlock(); S.unlock.running=false; })]]],
+    ['Free day',[
+      ['free-none','None yet (next on Day 274)',sc('free')],
+      ['free','Plan active: details',sc('free','',giveFree)],
+      ['free-ok','Plan active: Free day sheet',sc('free','',giveFree,'free')],
+      ['free-done','Plan active: added',scDone('free','',function(){ giveFree(); USE4.free(); })],
+      ['free-run','Active: Free day running',sc('free','',function(){ giveFree(); USE4.free(); })],
+      ['free-due','With Pay later dues',sc('free','',function(){ giveFree(); USE4.pl(); })],
+      ['free-exp','Plan ended: details',sc('free','expired',giveFree)],
+      ['free-exp-ok','Plan ended: Free day sheet',sc('free','expired',giveFree,'free')],
+      ['free-exp-done','Plan ended: added',scDone('free','expired',function(){ giveFree(); USE4.free(); })]]],
+    ['Return EV',[
+      ['ret','Reasons',retSc(null,[{n:'ret'}])],
+      ['ret-other','Other reason, with a note',retSc({reason:'other'},[{n:'ret'}])],
+      ['ret-keep-town','Keep riding: out of town',retSc({reason:'town'},[{n:'ret'},{n:'ret-keep'}])],
+      ['ret-keep-break','Keep riding: taking a break',retSc({reason:'break'},[{n:'ret'},{n:'ret-keep'}])],
+      ['ret-keep-ev','Keep riding: EV problem',retSc({reason:'ev'},[{n:'ret'},{n:'ret-keep'}])],
+      ['ret-keep-nodp','EV problem, no Damage Protection',retSc({reason:'ev',dp:false},[{n:'ret'},{n:'ret-keep'}])],
+      ['ret-keep-work','Keep riding: stopping work',retSc({reason:'work'},[{n:'ret'},{n:'ret-keep'}])],
+      ['ret-keep-more','Other benefits opened',retSc({reason:'town',more:true},[{n:'ret'},{n:'ret-keep'}])],
+      ['ret-fix','EV problem: get it fixed sheet',retSc({reason:'ev'},[{n:'ret'},{n:'ret-keep'}],'','ret-fix')],
+      ['ret-reserve','Reserve EV',retSc({reason:'town'},[{n:'ret'},{n:'ret-keep'},{n:'ret-reserve'}])],
+      ['ret-reserve-ev','Reserve EV: after an EV problem',retSc({reason:'ev'},[{n:'ret'},{n:'ret-keep'},{n:'ret-reserve'}])],
+      ['ret-done','Request raised',retSc({reason:'work',raised:true},[{n:'ret-done'}])],
+      ['ret-done-res','Request raised, EV reserved',retSc({reason:'town',raised:true,reserved:true},[{n:'ret-done'}])],
+      ['ret-done-exp','Plan expired: EV locked',retSc({reason:'work',raised:true},[{n:'ret-done'}],'expired')],
+      ['ret-unlock','Plan expired: unlock sheet',retSc({reason:'work',raised:true},[{n:'ret-done'}],'expired','unlock')],
+      ['ret-done-unl','Plan expired: EV unlocked',function(){ reset('expired'); S.ret={reason:'work',raised:true}; USE4.unlock(); stack=[{n:'ret-done'}]; draw(true); }]]],
+    ['Goodies',[
+      ['helmet','Helmet, Day 240',function(){ reset(); stack=[{n:'days'},{n:'detail',p:{k:'helmet',day:240}}]; draw(true); }]]]
   ];
   var P, cur='home';
   function panelSync(){
@@ -8221,9 +8921,14 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
     if(!t&&w) cur=w.dataset.act==='hold-ended'?(S.mode==='expired'?'hold-exp-ended':'hold-ended'):(S.mode==='expired'?'hold-exp-end':'hold-end');
     else if(!t) cur=(document.querySelector('#scr .hd-strip')?'hold-home':'home');
     else if(root.querySelector('.bdf-pop')) cur='pop';
-    else if(w) cur={hold:S.mode==='expired'?'hold-exp-pay':'hold-pay','end-hold':S.mode==='expired'?'hold-exp-end':'hold-end','hold-ended':S.mode==='expired'?'hold-exp-ended':'hold-ended',pl:'pl-ok',emi:'emi-pay'}[w.dataset.act]||cur;
-    else if(t.n==='days'||t.n==='all') cur=t.n;
-    else if(t.n==='done') cur=(t.p.k==='hold'&&S.mode==='expired')?'hold-exp-done':t.p.k+'-done';
+    else if(w){ var x=S.mode==='expired', tk=t.p&&t.p.k;
+      cur={hold:x?'hold-exp-pay':'hold-pay','end-hold':x?'hold-exp-end':'hold-end','hold-ended':x?'hold-exp-ended':'hold-ended',
+        pl:x?'pl-exp-ok':'pl-ok',emi:x?'emi-exp-pay':'emi-pay','emi-next':'emi-next','ret-unlocked':'ret-done-unl','ret-fix':'ret-fix','emi-part-paid':'emi-next-done','emi-complete':'emi-complete',
+        'pay-dues':{pl:S.pl?'pl-dues':'pl-due',emi:'emi-due',free:'free-due',hold:'hold-due',unlock:'unlock-due'}[tk]||cur,'dues-paid':tk==='pl'?'pl-paid':cur,unlock:t.n==='ret-done'?'ret-unlock':'unlock-pay',free:x?'free-exp-ok':'free-ok'}[w.dataset.act]||cur; }
+    else if(/^ret/.test(t.n)) cur=retKey();
+    else if(t.n==='days'||t.n==='all') cur=(t.n==='days'&&S.launch)?'days-launch':t.n;
+    else if(t.n==='done') cur=(S.mode==='expired'&&/^(hold|pl|free)$/.test(t.p.k))?t.p.k+'-exp-done':t.p.k+'-done';
+    else if(t.n==='detail'&&KEY4[t.p.k]) cur=KEY4[t.p.k]();
     else if(t.n==='detail'&&t.p.k==='hold') cur=holdKey();
     else if(t.n==='detail') cur=t.p.k==='emi'&&S.due&&!S.emi?'emi-due':(t.p.k==='helmet'||t.p.k==='unlock'||t.p.k==='hold'||t.p.k==='pl'||t.p.k==='emi'?t.p.k:'');
     [].forEach.call(P.querySelectorAll('button.st'),function(b){ b.classList.toggle('on',b.dataset.s===cur); });
@@ -8231,7 +8936,7 @@ body.hs-8 #scr .hx-headbtns{margin-left:28px} /* still 40 px from the greeting *
   function buildPanel(){
     if(P||!document.body) return;
     P=document.createElement('aside'); P.className='bdf-panel'; P.setAttribute('aria-label','Flow steps');
-    var n=0, html='<h4>Bounce Days flow</h4><p class="hint">Rider on Day 214, plan active till 20 Oct. Thank You benefits: 1 Hold EV, 1 Pay later, 1 EMI week. Tap any step, or tap through on the phone.</p>';
+    var n=0, html='<h4>Bounce Days flow</h4><p class="hint">Rider on Day 214. Plan ends 20 Oct, 10:30 PM. "Now" is 20 Oct, 2:00 PM (plan active) or 21 Oct, 9:00 AM (plan ended). Thank You benefits: 1 Hold EV, 1 Pay later, 1 EMI week.</p>';
     STEPS.forEach(function(g){ html+='<p class="g">'+g[0]+'</p>'; g[1].forEach(function(s){ n++; html+='<button type="button" class="st" data-s="'+s[0]+'"><i>'+n+'</i>'+s[1]+'</button>'; }); });
     html+='<button type="button" class="reset">Reset benefits</button>';
     P.innerHTML=html; document.body.appendChild(P);
